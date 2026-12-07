@@ -1,0 +1,3676 @@
+[
+  {
+    "id": "adam",
+    "name": "Adam",
+    "hebrew": "אָדָם",
+    "sex": "m",
+    "branch": "spine",
+    "strip": true,
+    "meaning": {
+      "text": "Human, or man. Genesis 2:7 also plays on the word for the ground he is formed from.",
+      "basis": "hebrew"
+    },
+    "summary": "The man God forms from the dust and places in the garden. Genesis also uses Adam for humankind, male and female, made in God's image. He is the father of Cain, Abel, and Seth, and of other sons and daughters the book does not name. He lives 930 years.",
+    "keyVerses": [
+      "Gen 1:26–28",
+      "Gen 2:7",
+      "Gen 5:1–5"
+    ],
+    "spouseIds": [
+      "eve"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "eve",
+    "name": "Eve",
+    "hebrew": "חַוָּה",
+    "sex": "f",
+    "meaning": {
+      "text": "Adam names her Eve because she is the mother of all living.",
+      "basis": "genesis"
+    },
+    "summary": "The woman made from the man's side. She and Adam eat the fruit God had forbidden, and God clothes them and sends them out of the garden. She bears Cain, Abel, and Seth. She says God has appointed Seth in Abel's place.",
+    "keyVerses": [
+      "Gen 2:21–25",
+      "Gen 3:20",
+      "Gen 4:1–2",
+      "Gen 4:25"
+    ],
+    "spouseIds": [
+      "adam"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "cain",
+    "name": "Cain",
+    "sex": "m",
+    "fatherId": "adam",
+    "motherId": "eve",
+    "branch": "cain",
+    "badge": "Cain's line",
+    "meaning": {
+      "text": "Eve says, “I have gotten a man.”",
+      "basis": "genesis"
+    },
+    "summary": "Adam and Eve's first son, a worker of the ground. God does not regard his offering as he regards Abel's. Cain kills Abel and is sent away to the land of Nod, east of Eden. He builds a city and names it after his son Enoch. Genesis does not give Cain a lifespan.",
+    "keyVerses": [
+      "Gen 4:1–17"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "abel",
+    "name": "Abel",
+    "sex": "m",
+    "fatherId": "adam",
+    "motherId": "eve",
+    "meaning": {
+      "text": "A breath, or vapor.",
+      "basis": "hebrew"
+    },
+    "summary": "Cain's brother, a keeper of sheep. He brings the firstborn of his flock, and the LORD regards Abel and his offering. Cain kills him in the field. Seth is born after this, in Abel's place.",
+    "keyVerses": [
+      "Gen 4:2–10",
+      "Gen 4:25"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "seth",
+    "name": "Seth",
+    "sex": "m",
+    "fatherId": "adam",
+    "motherId": "eve",
+    "branch": "spine",
+    "aliases": [
+      "Sheth"
+    ],
+    "meaning": {
+      "text": "Eve says God has appointed her another child in Abel's place.",
+      "basis": "genesis"
+    },
+    "summary": "Son of Adam and Eve, born when Adam is 130, after Abel's death. His line is the one Genesis 5 follows down to Noah. He lives 912 years. In his days people begin to call on the name of the LORD.",
+    "keyVerses": [
+      "Gen 4:25–26",
+      "Gen 5:3–8"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "enoch-cain",
+    "name": "Enoch",
+    "sex": "m",
+    "fatherId": "cain",
+    "branch": "cain",
+    "disambiguator": "Cain's son",
+    "summary": "Cain's son. Cain builds a city and names it Enoch, after him. This is not the Enoch who walks with God.",
+    "keyVerses": [
+      "Gen 4:17"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "irad",
+    "name": "Irad",
+    "sex": "m",
+    "fatherId": "enoch-cain",
+    "branch": "cain",
+    "summary": "Son of Enoch, in Cain's line. Father of Mehujael.",
+    "keyVerses": [
+      "Gen 4:18"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "mehujael",
+    "name": "Mehujael",
+    "sex": "m",
+    "fatherId": "irad",
+    "branch": "cain",
+    "summary": "Son of Irad, in Cain's line. Father of Methushael.",
+    "keyVerses": [
+      "Gen 4:18"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "methushael",
+    "name": "Methushael",
+    "sex": "m",
+    "fatherId": "mehujael",
+    "branch": "cain",
+    "aliases": [
+      "Methusael"
+    ],
+    "summary": "Son of Mehujael, in Cain's line. Father of Lamech. Some English Bibles spell the name Methusael.",
+    "keyVerses": [
+      "Gen 4:18"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "lamech-cain",
+    "name": "Lamech",
+    "sex": "m",
+    "fatherId": "methushael",
+    "branch": "cain",
+    "disambiguator": "Cain's line",
+    "summary": "A descendant of Cain who takes two wives, Adah and Zillah. He boasts to them that he has killed a man for wounding him, and that if Cain is avenged seven times, Lamech is avenged seventy-seven. He is not the Lamech who fathers Noah.",
+    "keyVerses": [
+      "Gen 4:18–24"
+    ],
+    "spouseIds": [
+      "adah",
+      "zillah"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "adah",
+    "name": "Adah",
+    "sex": "f",
+    "disambiguator": "Lamech's wife",
+    "summary": "One of Lamech's two wives, in Cain's line. Mother of Jabal and Jubal.",
+    "keyVerses": [
+      "Gen 4:19–21"
+    ],
+    "spouseIds": [
+      "lamech-cain"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "zillah",
+    "name": "Zillah",
+    "sex": "f",
+    "summary": "One of Lamech's two wives, in Cain's line. Mother of Tubal-cain and Naamah.",
+    "keyVerses": [
+      "Gen 4:19–22"
+    ],
+    "spouseIds": [
+      "lamech-cain"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jabal",
+    "name": "Jabal",
+    "sex": "m",
+    "fatherId": "lamech-cain",
+    "motherId": "adah",
+    "branch": "cain",
+    "summary": "Son of Lamech and Adah. Genesis calls him the father of those who live in tents and keep livestock.",
+    "keyVerses": [
+      "Gen 4:20"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "jubal",
+    "name": "Jubal",
+    "sex": "m",
+    "fatherId": "lamech-cain",
+    "motherId": "adah",
+    "branch": "cain",
+    "summary": "Son of Lamech and Adah, brother of Jabal. Genesis calls him the father of those who play the lyre and the pipe.",
+    "keyVerses": [
+      "Gen 4:21"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "tubal-cain",
+    "name": "Tubal-cain",
+    "sex": "m",
+    "fatherId": "lamech-cain",
+    "motherId": "zillah",
+    "branch": "cain",
+    "summary": "Son of Lamech and Zillah. He forges tools of bronze and iron. His sister is Naamah.",
+    "keyVerses": [
+      "Gen 4:22"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "naamah",
+    "name": "Naamah",
+    "sex": "f",
+    "fatherId": "lamech-cain",
+    "motherId": "zillah",
+    "branch": "cain",
+    "summary": "Daughter of Lamech and Zillah, sister of Tubal-cain. Genesis names her and does not tell her story.",
+    "keyVerses": [
+      "Gen 4:22"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "enosh",
+    "name": "Enosh",
+    "sex": "m",
+    "fatherId": "seth",
+    "branch": "spine",
+    "aliases": [
+      "Enos"
+    ],
+    "summary": "Son of Seth, born when Seth is 105. He lives 905 years. Genesis says that in his days people begin to call on the name of the LORD.",
+    "keyVerses": [
+      "Gen 4:26",
+      "Gen 5:6–11"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "kenan",
+    "name": "Kenan",
+    "sex": "m",
+    "fatherId": "enosh",
+    "branch": "spine",
+    "aliases": [
+      "Cainan"
+    ],
+    "summary": "Son of Enosh, born when Enosh is 90. He lives 910 years. Some English Bibles spell his name Cainan.",
+    "keyVerses": [
+      "Gen 5:9–14"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "mahalalel",
+    "name": "Mahalalel",
+    "sex": "m",
+    "fatherId": "kenan",
+    "branch": "spine",
+    "aliases": [
+      "Mahalaleel"
+    ],
+    "summary": "Son of Kenan, born when Kenan is 70. He lives 895 years.",
+    "keyVerses": [
+      "Gen 5:12–17"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "jared",
+    "name": "Jared",
+    "sex": "m",
+    "fatherId": "mahalalel",
+    "branch": "spine",
+    "summary": "Son of Mahalalel, born when Mahalalel is 65. He lives 962 years. Father of Enoch.",
+    "keyVerses": [
+      "Gen 5:15–20"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "enoch",
+    "name": "Enoch",
+    "sex": "m",
+    "fatherId": "jared",
+    "branch": "spine",
+    "disambiguator": "Walked with God",
+    "summary": "Son of Jared and father of Methuselah. After Methuselah's birth he walks with God 300 years. All his days are 365 years. Genesis says he walked with God, and he was not, for God took him. It does not say that he died.",
+    "keyVerses": [
+      "Gen 5:18–24"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "methuselah",
+    "name": "Methuselah",
+    "sex": "m",
+    "fatherId": "enoch",
+    "branch": "spine",
+    "strip": true,
+    "summary": "Son of Enoch and father of Lamech. He is born when Enoch is 65, and he lives 969 years, longer than anyone else in this list. On the ages Genesis gives, those 969 years end in the year of the flood. The flood story itself does not mention him.",
+    "keyVerses": [
+      "Gen 5:21–27"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "lamech",
+    "name": "Lamech",
+    "sex": "m",
+    "fatherId": "methuselah",
+    "branch": "spine",
+    "disambiguator": "Noah's father",
+    "meaning": {
+      "text": "He names Noah and says this son will bring comfort from their toil, because of the ground the LORD has cursed.",
+      "basis": "genesis"
+    },
+    "summary": "Son of Methuselah and father of Noah. He is 182 when Noah is born and lives 777 years. On these ages his life ends five years before the flood. This is not the Lamech in Cain's line.",
+    "keyVerses": [
+      "Gen 5:25–31"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "noah",
+    "name": "Noah",
+    "hebrew": "נֹחַ",
+    "sex": "m",
+    "fatherId": "lamech",
+    "branch": "spine",
+    "strip": true,
+    "meaning": {
+      "text": "Lamech names him and speaks of comfort and rest from toil.",
+      "basis": "genesis"
+    },
+    "summary": "Son of Lamech. Genesis calls him a righteous man, blameless in his generation, who walks with God. He builds the ark, and he is 600 when the flood comes. After the flood God makes a covenant with him and sets the bow in the clouds. He plants a vineyard, and later he speaks over his sons. He lives 350 years after the flood, 950 in all.",
+    "keyVerses": [
+      "Gen 5:29–32",
+      "Gen 6:8–9",
+      "Gen 7:6",
+      "Gen 9:28–29"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "shem",
+    "name": "Shem",
+    "sex": "m",
+    "fatherId": "noah",
+    "branch": "spine",
+    "strip": true,
+    "summary": "Son of Noah, and ancestor of Eber and of Abraham. He is 100 when Arphaxad is born, two years after the flood, and he lives 500 years after that, 600 in all. On these ages he is still living after Abraham dies. He and Japheth cover their father when Noah lies uncovered in his tent. Genesis calls him the father of all the children of Eber.",
+    "keyVerses": [
+      "Gen 9:23–27",
+      "Gen 10:21",
+      "Gen 11:10–11"
+    ],
+    "note": "His birth year comes from Genesis 11:10, not from the grouped age in Genesis 5:32. See About the years.",
+    "kind": "person"
+  },
+  {
+    "id": "ham",
+    "name": "Ham",
+    "sex": "m",
+    "fatherId": "noah",
+    "branch": "nations",
+    "badge": "Nations",
+    "summary": "Son of Noah, called the youngest. He sees his father's nakedness and tells his brothers. Noah speaks a hard word over Canaan, Ham's son, and blessings over Shem and Japheth. Ham's sons are Cush, Mizraim, Put, and Canaan. Genesis does not give Ham his own birth year.",
+    "keyVerses": [
+      "Gen 5:32",
+      "Gen 9:22–27",
+      "Gen 10:6"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "japheth",
+    "name": "Japheth",
+    "sex": "m",
+    "fatherId": "noah",
+    "branch": "nations",
+    "badge": "Nations",
+    "summary": "Son of Noah. He and Shem cover their father without looking. Noah says God will enlarge Japheth and that he will dwell in the tents of Shem. Genesis 10:21 can be read as calling Japheth the elder brother. His birth year is not given on its own. His sons are Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras.",
+    "keyVerses": [
+      "Gen 5:32",
+      "Gen 9:23–27",
+      "Gen 10:2–5",
+      "Gen 10:21"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "gomer",
+    "name": "Gomer",
+    "fatherId": "japheth",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Japheth.",
+    "keyVerses": [
+      "Gen 10:2"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "magog",
+    "name": "Magog",
+    "fatherId": "japheth",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Japheth.",
+    "keyVerses": [
+      "Gen 10:2"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "madai",
+    "name": "Madai",
+    "fatherId": "japheth",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Japheth.",
+    "keyVerses": [
+      "Gen 10:2"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "javan",
+    "name": "Javan",
+    "fatherId": "japheth",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Japheth.",
+    "keyVerses": [
+      "Gen 10:2"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "tubal",
+    "name": "Tubal",
+    "fatherId": "japheth",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Japheth.",
+    "keyVerses": [
+      "Gen 10:2"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "meshech",
+    "name": "Meshech",
+    "fatherId": "japheth",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Japheth.",
+    "keyVerses": [
+      "Gen 10:2"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "tiras",
+    "name": "Tiras",
+    "fatherId": "japheth",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Japheth.",
+    "keyVerses": [
+      "Gen 10:2"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "ashkenaz",
+    "name": "Ashkenaz",
+    "fatherId": "gomer",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Gomer.",
+    "keyVerses": [
+      "Gen 10:3"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "riphath",
+    "name": "Riphath",
+    "fatherId": "gomer",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Gomer.",
+    "keyVerses": [
+      "Gen 10:3"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "togarmah",
+    "name": "Togarmah",
+    "fatherId": "gomer",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Gomer.",
+    "keyVerses": [
+      "Gen 10:3"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "elishah",
+    "name": "Elishah",
+    "fatherId": "javan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Javan.",
+    "keyVerses": [
+      "Gen 10:4"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "tarshish",
+    "name": "Tarshish",
+    "fatherId": "javan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Javan.",
+    "keyVerses": [
+      "Gen 10:4"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "kittim",
+    "name": "Kittim",
+    "fatherId": "javan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Javan.",
+    "keyVerses": [
+      "Gen 10:4"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "dodanim",
+    "name": "Dodanim",
+    "fatherId": "javan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Javan.",
+    "keyVerses": [
+      "Gen 10:4"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "cush",
+    "name": "Cush",
+    "fatherId": "ham",
+    "branch": "nations",
+    "summary": "Son of Ham. Father of Seba, Havilah, Sabtah, Raamah, and Sabteca, and of Nimrod.",
+    "keyVerses": [
+      "Gen 10:6"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "mizraim",
+    "name": "Mizraim",
+    "fatherId": "ham",
+    "branch": "nations",
+    "aliases": [
+      "Egypt"
+    ],
+    "summary": "Son of Ham. The name is the Hebrew word usually translated Egypt. Genesis lists peoples that come from him, including the Casluhim, from whom it says the Philistines came.",
+    "keyVerses": [
+      "Gen 10:6"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "put",
+    "name": "Put",
+    "fatherId": "ham",
+    "branch": "nations",
+    "aliases": [
+      "Phut"
+    ],
+    "summary": "Son of Ham. Genesis names him and does not list his sons.",
+    "keyVerses": [
+      "Gen 10:6"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "canaan",
+    "name": "Canaan",
+    "fatherId": "ham",
+    "branch": "nations",
+    "summary": "Son of Ham. Noah speaks a curse over Canaan after Ham sees Noah's nakedness. Canaan's descendants include Sidon, Heth, and the peoples of the land later promised to Abraham. Genesis 10 traces their border from Sidon toward Gaza and toward Sodom and Gomorrah.",
+    "keyVerses": [
+      "Gen 9:25–27",
+      "Gen 10:15–19"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "seba",
+    "name": "Seba",
+    "fatherId": "cush",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Cush.",
+    "keyVerses": [
+      "Gen 10:7"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "havilah-cush",
+    "name": "Havilah",
+    "fatherId": "cush",
+    "branch": "nations",
+    "disambiguator": "Cush's son",
+    "summary": "Named in the Table of Nations as a son of Cush.",
+    "keyVerses": [
+      "Gen 10:7"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "sabtah",
+    "name": "Sabtah",
+    "fatherId": "cush",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Cush.",
+    "keyVerses": [
+      "Gen 10:7"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "raamah",
+    "name": "Raamah",
+    "fatherId": "cush",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Cush.",
+    "keyVerses": [
+      "Gen 10:7"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "sabteca",
+    "name": "Sabteca",
+    "fatherId": "cush",
+    "branch": "nations",
+    "aliases": [
+      "Sabtechah"
+    ],
+    "summary": "Named in the Table of Nations as a son of Cush.",
+    "keyVerses": [
+      "Gen 10:7"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "nimrod",
+    "name": "Nimrod",
+    "sex": "m",
+    "fatherId": "cush",
+    "branch": "nations",
+    "summary": "Son of Cush. Genesis calls him a mighty hunter before the LORD. The beginning of his kingdom is Babel, Erech, Accad, and Calneh in the land of Shinar. The next verses name Nineveh, Rehoboth-Ir, Calah, and Resen. Translations differ on whether Nimrod or Asshur is the one who goes out to build those cities. The tower story in Genesis 11 also names Babel, and it does not mention Nimrod.",
+    "keyVerses": [
+      "Gen 10:8–12"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "sheba-raamah",
+    "name": "Sheba",
+    "fatherId": "raamah",
+    "branch": "nations",
+    "disambiguator": "Raamah's son",
+    "summary": "Named in the Table of Nations as a son of Raamah.",
+    "keyVerses": [
+      "Gen 10:7"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "dedan-raamah",
+    "name": "Dedan",
+    "fatherId": "raamah",
+    "branch": "nations",
+    "disambiguator": "Raamah's son",
+    "summary": "Named in the Table of Nations as a son of Raamah.",
+    "keyVerses": [
+      "Gen 10:7"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "ludim",
+    "name": "Ludim",
+    "kind": "clan",
+    "fatherId": "mizraim",
+    "branch": "nations",
+    "summary": "A people named in the Table of Nations under Mizraim.",
+    "keyVerses": [
+      "Gen 10:13–14"
+    ]
+  },
+  {
+    "id": "anamim",
+    "name": "Anamim",
+    "kind": "clan",
+    "fatherId": "mizraim",
+    "branch": "nations",
+    "summary": "A people named in the Table of Nations under Mizraim.",
+    "keyVerses": [
+      "Gen 10:13–14"
+    ]
+  },
+  {
+    "id": "lehabim",
+    "name": "Lehabim",
+    "kind": "clan",
+    "fatherId": "mizraim",
+    "branch": "nations",
+    "summary": "A people named in the Table of Nations under Mizraim.",
+    "keyVerses": [
+      "Gen 10:13–14"
+    ]
+  },
+  {
+    "id": "naphtuhim",
+    "name": "Naphtuhim",
+    "kind": "clan",
+    "fatherId": "mizraim",
+    "branch": "nations",
+    "summary": "A people named in the Table of Nations under Mizraim.",
+    "keyVerses": [
+      "Gen 10:13–14"
+    ]
+  },
+  {
+    "id": "pathrusim",
+    "name": "Pathrusim",
+    "kind": "clan",
+    "fatherId": "mizraim",
+    "branch": "nations",
+    "summary": "A people named in the Table of Nations under Mizraim.",
+    "keyVerses": [
+      "Gen 10:13–14"
+    ]
+  },
+  {
+    "id": "casluhim",
+    "name": "Casluhim",
+    "kind": "clan",
+    "fatherId": "mizraim",
+    "branch": "nations",
+    "summary": "A people named under Mizraim. Genesis says the Philistines came from the Casluhim.",
+    "keyVerses": [
+      "Gen 10:13–14"
+    ]
+  },
+  {
+    "id": "caphtorim",
+    "name": "Caphtorim",
+    "kind": "clan",
+    "fatherId": "mizraim",
+    "branch": "nations",
+    "summary": "A people named in the Table of Nations under Mizraim.",
+    "keyVerses": [
+      "Gen 10:13–14"
+    ]
+  },
+  {
+    "id": "sidon",
+    "name": "Sidon",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "summary": "Canaan's firstborn, named in the Table of Nations.",
+    "keyVerses": [
+      "Gen 10:15"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "heth",
+    "name": "Heth",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "summary": "Son of Canaan. The Hittites Abraham deals with at Hebron are called the sons of Heth.",
+    "keyVerses": [
+      "Gen 10:15"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "jebusites",
+    "name": "Jebusites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Jebusite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "amorites",
+    "name": "Amorites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Amorite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "girgashites",
+    "name": "Girgashites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Girgasite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "hivites",
+    "name": "Hivites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Hivite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "arkites",
+    "name": "Arkites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Arkite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "sinites",
+    "name": "Sinites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Sinite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "arvadites",
+    "name": "Arvadites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Arvadite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "zemarites",
+    "name": "Zemarites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Zemarite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "hamathites",
+    "name": "Hamathites",
+    "kind": "clan",
+    "fatherId": "canaan",
+    "branch": "nations",
+    "aliases": [
+      "Hamathite"
+    ],
+    "summary": "A people named in the Table of Nations under Canaan.",
+    "keyVerses": [
+      "Gen 10:16–18"
+    ]
+  },
+  {
+    "id": "elam",
+    "name": "Elam",
+    "fatherId": "shem",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Shem.",
+    "keyVerses": [
+      "Gen 10:22"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "asshur",
+    "name": "Asshur",
+    "fatherId": "shem",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Shem.",
+    "keyVerses": [
+      "Gen 10:22"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "lud-shem",
+    "name": "Lud",
+    "fatherId": "shem",
+    "branch": "nations",
+    "disambiguator": "Shem's son",
+    "summary": "Named in the Table of Nations as a son of Shem.",
+    "keyVerses": [
+      "Gen 10:22"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "aram-shem",
+    "name": "Aram",
+    "fatherId": "shem",
+    "branch": "nations",
+    "disambiguator": "Shem's son",
+    "summary": "Named in the Table of Nations as a son of Shem.",
+    "keyVerses": [
+      "Gen 10:22"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "uz-aram",
+    "name": "Uz",
+    "fatherId": "aram-shem",
+    "branch": "nations",
+    "disambiguator": "Aram's son",
+    "summary": "Named in the Table of Nations as a son of Aram.",
+    "keyVerses": [
+      "Gen 10:23"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "hul",
+    "name": "Hul",
+    "fatherId": "aram-shem",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Aram.",
+    "keyVerses": [
+      "Gen 10:23"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "gether",
+    "name": "Gether",
+    "fatherId": "aram-shem",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Aram.",
+    "keyVerses": [
+      "Gen 10:23"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "mash",
+    "name": "Mash",
+    "fatherId": "aram-shem",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Aram.",
+    "keyVerses": [
+      "Gen 10:23"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "arphaxad",
+    "name": "Arphaxad",
+    "sex": "m",
+    "fatherId": "shem",
+    "branch": "spine",
+    "aliases": [
+      "Arpachshad"
+    ],
+    "summary": "Son of Shem, born two years after the flood, when Shem is 100. He lives 438 years. Father of Shelah.",
+    "keyVerses": [
+      "Gen 10:24",
+      "Gen 11:10–13"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "shelah",
+    "name": "Shelah",
+    "sex": "m",
+    "fatherId": "arphaxad",
+    "branch": "spine",
+    "aliases": [
+      "Salah"
+    ],
+    "disambiguator": "Arphaxad's son",
+    "summary": "Son of Arphaxad, born when Arphaxad is 35. He lives 433 years. Father of Eber. Not Judah's son of the same name.",
+    "keyVerses": [
+      "Gen 11:12–15"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "eber",
+    "name": "Eber",
+    "sex": "m",
+    "fatherId": "shelah",
+    "branch": "spine",
+    "summary": "Son of Shelah, born when Shelah is 30. He lives 464 years. Father of Peleg and Joktan. Genesis calls Shem the father of all the children of Eber.",
+    "keyVerses": [
+      "Gen 10:21",
+      "Gen 10:25",
+      "Gen 11:14–17"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "peleg",
+    "name": "Peleg",
+    "sex": "m",
+    "fatherId": "eber",
+    "branch": "spine",
+    "meaning": {
+      "text": "He is named Peleg, for in his days the earth was divided.",
+      "basis": "genesis"
+    },
+    "summary": "Son of Eber and brother of Joktan. He is born when Eber is 34 and lives 239 years. Genesis ties his name to the earth being divided. It does not say that this is the same event as the tower of Babel, and it does not date Babel.",
+    "keyVerses": [
+      "Gen 10:25",
+      "Gen 11:16–19"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "joktan",
+    "name": "Joktan",
+    "sex": "m",
+    "fatherId": "eber",
+    "branch": "nations",
+    "badge": "Nations",
+    "summary": "Son of Eber and brother of Peleg. Genesis lists thirteen sons, and their dwelling from Mesha toward Sephar, the hill country of the east.",
+    "keyVerses": [
+      "Gen 10:25–30"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "almodad",
+    "name": "Almodad",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "sheleph",
+    "name": "Sheleph",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "hazarmaveth",
+    "name": "Hazarmaveth",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "aliases": [
+      "Hazar-maveth"
+    ],
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "jerah",
+    "name": "Jerah",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "hadoram",
+    "name": "Hadoram",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "uzal",
+    "name": "Uzal",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "diklah",
+    "name": "Diklah",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "obal",
+    "name": "Obal",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "abimael",
+    "name": "Abimael",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "sheba-joktan",
+    "name": "Sheba",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "disambiguator": "Joktan's son",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "ophir",
+    "name": "Ophir",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "havilah-joktan",
+    "name": "Havilah",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "disambiguator": "Joktan's son",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "jobab",
+    "name": "Jobab",
+    "fatherId": "joktan",
+    "branch": "nations",
+    "summary": "Named in the Table of Nations as a son of Joktan.",
+    "keyVerses": [
+      "Gen 10:26–29"
+    ],
+    "sex": "m",
+    "kind": "person"
+  },
+  {
+    "id": "reu",
+    "name": "Reu",
+    "sex": "m",
+    "fatherId": "peleg",
+    "branch": "spine",
+    "summary": "Son of Peleg, born when Peleg is 30. He lives 239 years. Father of Serug.",
+    "keyVerses": [
+      "Gen 11:18–21"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "serug",
+    "name": "Serug",
+    "sex": "m",
+    "fatherId": "reu",
+    "branch": "spine",
+    "summary": "Son of Reu, born when Reu is 32. He lives 230 years. Father of Nahor.",
+    "keyVerses": [
+      "Gen 11:20–23"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "nahor-elder",
+    "name": "Nahor",
+    "sex": "m",
+    "fatherId": "serug",
+    "branch": "spine",
+    "disambiguator": "Terah's father",
+    "summary": "Son of Serug, born when Serug is 30. He lives 148 years. Father of Terah. Abraham's brother is a later Nahor.",
+    "keyVerses": [
+      "Gen 11:22–25"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "terah",
+    "name": "Terah",
+    "sex": "m",
+    "fatherId": "nahor-elder",
+    "branch": "spine",
+    "summary": "Son of Nahor. He is 70 when Genesis says he fathered Abram, Nahor, and Haran, and he lives 205 years. He takes Abram, Lot, and Sarai from Ur of the Chaldeans toward Canaan, and they settle in Haran. Terah dies in Haran. The ages and the order of the chapters do not line up neatly. See About the years.",
+    "keyVerses": [
+      "Gen 11:24–32"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "abraham",
+    "name": "Abraham",
+    "hebrew": "אַבְרָהָם",
+    "sex": "m",
+    "fatherId": "terah",
+    "branch": "spine",
+    "strip": true,
+    "alsoCalled": [
+      "Abram"
+    ],
+    "meaning": {
+      "text": "God renames Abram as Abraham, a father of many nations.",
+      "basis": "genesis"
+    },
+    "summary": "Son of Terah. God calls him at 75 to leave his father's house for a land he will show him, and promises that all the families of the earth will be blessed in him. He believes God's promise of a son, and it is counted to him as righteousness. He is the husband of Sarah, and also of Hagar and Keturah. He is the father of Ishmael, Isaac, and the sons of Keturah. He dies at 175.",
+    "keyVerses": [
+      "Gen 12:1–4",
+      "Gen 15:6",
+      "Gen 17:1–5",
+      "Gen 25:7–8"
+    ],
+    "spouseIds": [
+      "sarah",
+      "hagar",
+      "keturah"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "sarah",
+    "name": "Sarah",
+    "hebrew": "שָׂרָה",
+    "sex": "f",
+    "fatherId": "terah",
+    "strip": true,
+    "alsoCalled": [
+      "Sarai"
+    ],
+    "meaning": {
+      "text": "Genesis changes Sarai to Sarah and does not define the word. The Hebrew name is commonly understood to mean princess.",
+      "basis": "hebrew"
+    },
+    "summary": "Abraham's wife. For years she has no child. She gives her servant Hagar to Abraham, and later she laughs when a son is promised in her old age. She bears Isaac. She dies at 127 in Kiriath-arba, that is Hebron, and Abraham buries her in the cave of Machpelah.",
+    "keyVerses": [
+      "Gen 11:29–30",
+      "Gen 17:15–19",
+      "Gen 21:1–7",
+      "Gen 23:1–2"
+    ],
+    "note": "Abraham says Sarah is his sister, the daughter of his father but not of his mother (Genesis 20:12). Genesis 11:31 calls her Terah's daughter-in-law. This tree follows Abraham's statement and lists Terah as her father. Her mother is not named. Her birth year is a reading of Genesis 17:17, marked as worked out.",
+    "spouseIds": [
+      "abraham"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "nahor",
+    "name": "Nahor",
+    "sex": "m",
+    "fatherId": "terah",
+    "disambiguator": "Abraham's brother",
+    "summary": "Son of Terah and brother of Abraham and Haran. He marries Milcah, Haran's daughter. She bears him eight sons, including Bethuel, Rebekah's father. His concubine Reumah bears Tebah, Gaham, Tahash, and Maacah. Genesis does not give Nahor a birth year of his own.",
+    "keyVerses": [
+      "Gen 11:26–29",
+      "Gen 22:20–24"
+    ],
+    "spouseIds": [
+      "milcah",
+      "reumah"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "haran",
+    "name": "Haran",
+    "sex": "m",
+    "fatherId": "terah",
+    "summary": "Son of Terah. He dies in Ur of the Chaldeans while Terah is still alive. Father of Lot, Milcah, and Iscah.",
+    "keyVerses": [
+      "Gen 11:27–28"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "lot",
+    "name": "Lot",
+    "sex": "m",
+    "fatherId": "haran",
+    "summary": "Son of Haran and nephew of Abraham. He travels with Abraham from Haran, then chooses the Jordan valley and moves his tents as far as Sodom. Abraham rescues him from raiding kings. When Sodom is destroyed, Lot is led out. His wife looks back and becomes a pillar of salt. Genesis does not give her name. His two daughters bear Moab and Ben-ammi.",
+    "keyVerses": [
+      "Gen 11:31",
+      "Gen 13:8–13",
+      "Gen 14:12–16",
+      "Gen 19:15–38"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "milcah",
+    "name": "Milcah",
+    "sex": "f",
+    "fatherId": "haran",
+    "summary": "Daughter of Haran, sister of Lot and Iscah, and wife of Nahor. She bears eight sons, including Bethuel, the father of Rebekah.",
+    "keyVerses": [
+      "Gen 11:29",
+      "Gen 22:20–23"
+    ],
+    "spouseIds": [
+      "nahor"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "iscah",
+    "name": "Iscah",
+    "sex": "f",
+    "fatherId": "haran",
+    "summary": "Daughter of Haran, named with her sister Milcah. Genesis does not tell her story. It never says she is Sarah, and this tree does not treat them as the same person.",
+    "keyVerses": [
+      "Gen 11:29"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hagar",
+    "name": "Hagar",
+    "sex": "f",
+    "summary": "Egyptian servant of Sarah. Sarah gives her to Abraham as a wife, and she bears Ishmael. When she runs away, the angel of the LORD finds her and says the LORD has listened to her affliction. After Isaac is weaned she is sent away with the boy. God hears the boy and promises to make a nation of him.",
+    "keyVerses": [
+      "Gen 16:1–16",
+      "Gen 21:9–21"
+    ],
+    "spouseIds": [
+      "abraham"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "keturah",
+    "name": "Keturah",
+    "sex": "f",
+    "summary": "Abraham takes Keturah as a wife after Sarah's death. She bears Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. Abraham gives gifts to the sons of his concubines and sends them east, away from Isaac. Genesis calls Keturah a wife and also speaks of the sons of his concubines.",
+    "keyVerses": [
+      "Gen 25:1–6"
+    ],
+    "spouseIds": [
+      "abraham"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ishmael",
+    "name": "Ishmael",
+    "sex": "m",
+    "fatherId": "abraham",
+    "motherId": "hagar",
+    "meaning": {
+      "text": "The angel tells Hagar to name him Ishmael, because the LORD has listened to her affliction.",
+      "basis": "genesis"
+    },
+    "summary": "Son of Abraham and Hagar, born when Abraham is 86. He is circumcised at 13, on the day God gives Abraham the sign of the covenant. He and Hagar are later sent away. God is with the boy, and he grows up in the wilderness. He has twelve sons, called princes. He lives 137 years. He and Isaac bury Abraham.",
+    "keyVerses": [
+      "Gen 16:11–16",
+      "Gen 17:25",
+      "Gen 21:14–21",
+      "Gen 25:12–17"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "isaac",
+    "name": "Isaac",
+    "hebrew": "יִצְחָק",
+    "sex": "m",
+    "fatherId": "abraham",
+    "motherId": "sarah",
+    "branch": "spine",
+    "strip": true,
+    "meaning": {
+      "text": "Abraham laughs, and Sarah laughs. The child is named Isaac, from laughter.",
+      "basis": "genesis"
+    },
+    "summary": "Son of Abraham and Sarah, born when Abraham is 100. God tells Abraham to offer him, then provides a ram instead. Isaac marries Rebekah at 40. He is 60 when Jacob and Esau are born. In Gerar he says Rebekah is his sister, and God repeats the promise to him. He blesses Jacob. He dies at 180, and Esau and Jacob bury him.",
+    "keyVerses": [
+      "Gen 17:17–19",
+      "Gen 21:1–7",
+      "Gen 22:1–14",
+      "Gen 25:20–26",
+      "Gen 35:28–29"
+    ],
+    "spouseIds": [
+      "rebekah"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "nebaioth",
+    "name": "Nebaioth",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "aliases": [
+      "Nebajoth"
+    ],
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "kedar",
+    "name": "Kedar",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "adbeel",
+    "name": "Adbeel",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "mibsam",
+    "name": "Mibsam",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "mishma",
+    "name": "Mishma",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "dumah",
+    "name": "Dumah",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "massa",
+    "name": "Massa",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hadar",
+    "name": "Hadar",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "aliases": [
+      "Hadad"
+    ],
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "tema",
+    "name": "Tema",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jetur",
+    "name": "Jetur",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "naphish",
+    "name": "Naphish",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "kedemah",
+    "name": "Kedemah",
+    "sex": "m",
+    "fatherId": "ishmael",
+    "summary": "One of Ishmael's twelve sons, princes of their peoples.",
+    "keyVerses": [
+      "Gen 25:13–16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "basemath",
+    "name": "Basemath",
+    "sex": "f",
+    "fatherId": "ishmael",
+    "alsoCalled": [
+      "Mahalath"
+    ],
+    "aliases": [
+      "Bashemath"
+    ],
+    "summary": "Daughter of Ishmael and sister of Nebaioth. In Genesis 28:9 Esau marries Mahalath, Ishmael's daughter. In Genesis 36:3 his Ishmaelite wife is called Basemath, sister of Nebaioth, and she is the mother of Reuel. Genesis does not say whether the two names are one woman. This tree keeps one person and shows both names.",
+    "keyVerses": [
+      "Gen 28:9",
+      "Gen 36:3–4"
+    ],
+    "spouseIds": [
+      "esau"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "zimran",
+    "name": "Zimran",
+    "sex": "m",
+    "fatherId": "abraham",
+    "motherId": "keturah",
+    "summary": "Son of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:1–4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jokshan",
+    "name": "Jokshan",
+    "sex": "m",
+    "fatherId": "abraham",
+    "motherId": "keturah",
+    "summary": "Son of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:1–4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "medan",
+    "name": "Medan",
+    "sex": "m",
+    "fatherId": "abraham",
+    "motherId": "keturah",
+    "summary": "Son of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:1–4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "midian",
+    "name": "Midian",
+    "sex": "m",
+    "fatherId": "abraham",
+    "motherId": "keturah",
+    "summary": "Son of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:1–4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ishbak",
+    "name": "Ishbak",
+    "sex": "m",
+    "fatherId": "abraham",
+    "motherId": "keturah",
+    "summary": "Son of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:1–4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shuah",
+    "name": "Shuah",
+    "sex": "m",
+    "fatherId": "abraham",
+    "motherId": "keturah",
+    "summary": "Son of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:1–4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "sheba-jokshan",
+    "name": "Sheba",
+    "sex": "m",
+    "fatherId": "jokshan",
+    "disambiguator": "Jokshan's son",
+    "summary": "Son of Jokshan, and a grandson of Abraham and Keturah. Not the Sheba in the Table of Nations.",
+    "keyVerses": [
+      "Gen 25:3"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "dedan-jokshan",
+    "name": "Dedan",
+    "sex": "m",
+    "fatherId": "jokshan",
+    "disambiguator": "Jokshan's son",
+    "summary": "Son of Jokshan, and a grandson of Abraham and Keturah. Father of the Asshurim, Letushim, and Leummim. Not the Dedan in the Table of Nations.",
+    "keyVerses": [
+      "Gen 25:3"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ephah",
+    "name": "Ephah",
+    "sex": "m",
+    "fatherId": "midian",
+    "disambiguator": "Midian's son",
+    "summary": "Son of Midian, in the family of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "epher",
+    "name": "Epher",
+    "sex": "m",
+    "fatherId": "midian",
+    "disambiguator": "Midian's son",
+    "summary": "Son of Midian, in the family of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hanoch-midian",
+    "name": "Hanoch",
+    "sex": "m",
+    "fatherId": "midian",
+    "disambiguator": "Midian's son",
+    "summary": "Son of Midian, in the family of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "abida",
+    "name": "Abida",
+    "sex": "m",
+    "fatherId": "midian",
+    "aliases": [
+      "Abidah"
+    ],
+    "disambiguator": "Midian's son",
+    "summary": "Son of Midian, in the family of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "eldaah",
+    "name": "Eldaah",
+    "sex": "m",
+    "fatherId": "midian",
+    "disambiguator": "Midian's son",
+    "summary": "Son of Midian, in the family of Abraham and Keturah.",
+    "keyVerses": [
+      "Gen 25:4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "reumah",
+    "name": "Reumah",
+    "sex": "f",
+    "summary": "Nahor’s concubine. She bears Tebah, Gaham, Tahash, and Maacah.",
+    "keyVerses": [
+      "Gen 22:24"
+    ],
+    "spouseIds": [
+      "nahor"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "uz-nahor",
+    "name": "Uz",
+    "sex": "m",
+    "fatherId": "nahor",
+    "motherId": "milcah",
+    "aliases": [
+      "Huz"
+    ],
+    "disambiguator": "Nahor's son",
+    "summary": "Son of Nahor and Milcah. Abraham is told of these children after the binding of Isaac.",
+    "keyVerses": [
+      "Gen 22:20–23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "buz",
+    "name": "Buz",
+    "sex": "m",
+    "fatherId": "nahor",
+    "motherId": "milcah",
+    "summary": "Son of Nahor and Milcah. Abraham is told of these children after the binding of Isaac.",
+    "keyVerses": [
+      "Gen 22:20–23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "kemuel",
+    "name": "Kemuel",
+    "sex": "m",
+    "fatherId": "nahor",
+    "motherId": "milcah",
+    "summary": "Son of Nahor and Milcah. Abraham is told of these children after the binding of Isaac.",
+    "keyVerses": [
+      "Gen 22:20–23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "chesed",
+    "name": "Chesed",
+    "sex": "m",
+    "fatherId": "nahor",
+    "motherId": "milcah",
+    "summary": "Son of Nahor and Milcah. Abraham is told of these children after the binding of Isaac.",
+    "keyVerses": [
+      "Gen 22:20–23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hazo",
+    "name": "Hazo",
+    "sex": "m",
+    "fatherId": "nahor",
+    "motherId": "milcah",
+    "summary": "Son of Nahor and Milcah. Abraham is told of these children after the binding of Isaac.",
+    "keyVerses": [
+      "Gen 22:20–23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "pildash",
+    "name": "Pildash",
+    "sex": "m",
+    "fatherId": "nahor",
+    "motherId": "milcah",
+    "summary": "Son of Nahor and Milcah. Abraham is told of these children after the binding of Isaac.",
+    "keyVerses": [
+      "Gen 22:20–23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jidlaph",
+    "name": "Jidlaph",
+    "sex": "m",
+    "fatherId": "nahor",
+    "motherId": "milcah",
+    "summary": "Son of Nahor and Milcah. Abraham is told of these children after the binding of Isaac.",
+    "keyVerses": [
+      "Gen 22:20–23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "bethuel",
+    "name": "Bethuel",
+    "sex": "m",
+    "fatherId": "nahor",
+    "motherId": "milcah",
+    "summary": "Son of Nahor and Milcah, and father of Rebekah and Laban. Abraham's servant goes to their city to find a wife for Isaac.",
+    "keyVerses": [
+      "Gen 22:22–23",
+      "Gen 24:15",
+      "Gen 25:20"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "aram-kemuel",
+    "name": "Aram",
+    "sex": "m",
+    "fatherId": "kemuel",
+    "disambiguator": "Kemuel's son",
+    "summary": "Son of Kemuel and grandson of Nahor and Milcah. Not Shem's son Aram.",
+    "keyVerses": [
+      "Gen 22:21"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "laban",
+    "name": "Laban",
+    "sex": "m",
+    "fatherId": "bethuel",
+    "summary": "Son of Bethuel and brother of Rebekah. He receives Abraham's servant, and later Jacob. He gives Jacob Leah, then Rachel, and Jacob serves him twenty years, fourteen for the daughters and six for the flocks. His servants are Bilhah and Zilpah. He pursues Jacob when Jacob leaves, and they make a covenant at the heap called Galeed.",
+    "keyVerses": [
+      "Gen 24:29–31",
+      "Gen 29:15–30",
+      "Gen 31:41–55"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "rebekah",
+    "name": "Rebekah",
+    "sex": "f",
+    "fatherId": "bethuel",
+    "summary": "Daughter of Bethuel and sister of Laban. At the well she waters Abraham's servant and his camels, and she agrees to go and marry Isaac. Isaac is 40. He loves her. She is childless until Isaac prays, and she bears Esau and Jacob when Isaac is 60. The LORD tells her the older will serve the younger. She helps Jacob receive the blessing Isaac meant for Esau, and she sends Jacob to Laban.",
+    "keyVerses": [
+      "Gen 24:15–67",
+      "Gen 25:20–26",
+      "Gen 27:5–17"
+    ],
+    "spouseIds": [
+      "isaac"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "melchizedek",
+    "name": "Melchizedek",
+    "sex": "m",
+    "summary": "King of Salem and priest of God Most High. He blesses Abram after the rescue of Lot, and Abram gives him a tenth of everything. Genesis does not name his parents.",
+    "keyVerses": [
+      "Gen 14:18–20"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "eliezer",
+    "name": "Eliezer",
+    "sex": "m",
+    "disambiguator": "Of Damascus",
+    "summary": "A servant of Abram's house, from Damascus. Before Isaac is born, Abram says that this man of his house will be his heir. God says Abram's own son will be the heir instead.",
+    "keyVerses": [
+      "Gen 15:2–4"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "potiphar",
+    "name": "Potiphar",
+    "sex": "m",
+    "summary": "An officer of Pharaoh, captain of the guard. Joseph is sold to him in Egypt. He puts Joseph over his house, and later, when his wife accuses Joseph, he puts Joseph in the prison.",
+    "keyVerses": [
+      "Gen 37:36",
+      "Gen 39:1–20"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "pharaoh",
+    "name": "Pharaoh",
+    "sex": "m",
+    "disambiguator": "In Joseph's time",
+    "summary": "The king of Egypt in Joseph's story. He dreams of cows and of grain, sets Joseph over the land, and later welcomes Jacob's family. Genesis does not give his personal name. The Pharaoh in Abraham's visit to Egypt is not said to be the same king.",
+    "keyVerses": [
+      "Gen 41:1–45",
+      "Gen 47:1–10"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "potiphera",
+    "name": "Potiphera",
+    "sex": "m",
+    "aliases": [
+      "Poti-pherah"
+    ],
+    "summary": "Priest of On, and father of Asenath, Joseph's wife.",
+    "keyVerses": [
+      "Gen 41:45"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "asenath",
+    "name": "Asenath",
+    "sex": "f",
+    "fatherId": "potiphera",
+    "summary": "Daughter of Potiphera, priest of On. Pharaoh gives her to Joseph as a wife. She bears Manasseh and Ephraim before the years of famine.",
+    "keyVerses": [
+      "Gen 41:45",
+      "Gen 41:50–52"
+    ],
+    "spouseIds": [
+      "joseph"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hamor",
+    "name": "Hamor",
+    "sex": "m",
+    "summary": "A Hivite, prince of the land around Shechem. His son Shechem wants Dinah as a wife. Hamor asks Jacob's family for her. Simeon and Levi kill the men of the city.",
+    "keyVerses": [
+      "Gen 34:2–26"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shechem",
+    "name": "Shechem",
+    "sex": "m",
+    "fatherId": "hamor",
+    "summary": "Son of Hamor the Hivite. He seizes Dinah and lays with her by force, then asks to marry her. Simeon and Levi kill him when they attack the city.",
+    "keyVerses": [
+      "Gen 34:2–26"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "deborah",
+    "name": "Deborah",
+    "sex": "f",
+    "disambiguator": "Rebekah's nurse",
+    "summary": "Rebekah's nurse. She dies and is buried under an oak below Bethel. Jacob names the place Allon-bacuth.",
+    "keyVerses": [
+      "Gen 35:8"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "esau",
+    "name": "Esau",
+    "sex": "m",
+    "fatherId": "isaac",
+    "motherId": "rebekah",
+    "alsoCalled": [
+      "Edom"
+    ],
+    "badge": "Edom",
+    "summary": "Isaac and Rebekah's firstborn, born when Isaac is 60. He is red and hairy, a skillful hunter. He sells his birthright to Jacob for stew, and he is also called Edom, from the red stew. At 40 he marries Judith and Basemath, Hittite women, and they make life bitter for his parents. He later marries Ishmael's daughter as well. Jacob takes the blessing Isaac meant for him. The brothers meet again in peace. Esau settles in the hill country of Seir. Genesis 36 lists his family and says these are the generations of Esau, who is Edom. It also lists chiefs and kings of Edom.",
+    "keyVerses": [
+      "Gen 25:24–34",
+      "Gen 26:34–35",
+      "Gen 36:1–8"
+    ],
+    "note": "Genesis records Esau's wives in two places, with different names. At 40 (Genesis 26:34) he marries Judith, daughter of Beeri the Hittite, and Basemath, daughter of Elon the Hittite. Genesis 28:9 adds Mahalath, daughter of Ishmael. Genesis 36:2–3 lists Adah, daughter of Elon the Hittite; Oholibamah, daughter of Anah, daughter of Zibeon the Hivite; and Basemath, daughter of Ishmael. The book does not explain how the lists fit together. This tree follows the family list in Genesis 36 and keeps the earlier names in this note.",
+    "spouseIds": [
+      "adah-esau",
+      "oholibamah",
+      "basemath"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "adah-esau",
+    "name": "Adah",
+    "sex": "f",
+    "disambiguator": "Esau's wife",
+    "summary": "Daughter of Elon the Hittite, and Esau's wife in the family list of Genesis 36. Mother of Eliphaz. See Esau's note on the two lists of wives.",
+    "keyVerses": [
+      "Gen 36:2–4"
+    ],
+    "spouseIds": [
+      "esau"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "oholibamah",
+    "name": "Oholibamah",
+    "sex": "f",
+    "aliases": [
+      "Aholibamah"
+    ],
+    "summary": "Esau's wife in Genesis 36, mother of Jeush, Jaalam, and Korah. Genesis calls her the daughter of Anah, the daughter of Zibeon the Hivite. The same chapter also speaks of Anah as a son of Zibeon. It does not explain both, so this tree does not guess her grandparents.",
+    "keyVerses": [
+      "Gen 36:2–5",
+      "Gen 36:14",
+      "Gen 36:24"
+    ],
+    "spouseIds": [
+      "esau"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "eliphaz",
+    "name": "Eliphaz",
+    "sex": "m",
+    "fatherId": "esau",
+    "motherId": "adah-esau",
+    "summary": "Son of Esau and Adah. Father of Teman, Omar, Zepho, Gatam, and Kenaz, and, by Timna, of Amalek.",
+    "keyVerses": [
+      "Gen 36:4",
+      "Gen 36:10–12"
+    ],
+    "spouseIds": [
+      "timna"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "reuel",
+    "name": "Reuel",
+    "sex": "m",
+    "fatherId": "esau",
+    "motherId": "basemath",
+    "summary": "Son of Esau and Basemath, Ishmael's daughter. Father of Nahath, Zerah, Shammah, and Mizzah.",
+    "keyVerses": [
+      "Gen 36:4",
+      "Gen 36:10",
+      "Gen 36:13"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jeush",
+    "name": "Jeush",
+    "sex": "m",
+    "fatherId": "esau",
+    "motherId": "oholibamah",
+    "summary": "Son of Esau and Oholibamah.",
+    "keyVerses": [
+      "Gen 36:5"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jaalam",
+    "name": "Jaalam",
+    "sex": "m",
+    "fatherId": "esau",
+    "motherId": "oholibamah",
+    "summary": "Son of Esau and Oholibamah.",
+    "keyVerses": [
+      "Gen 36:5"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "korah-esau",
+    "name": "Korah",
+    "sex": "m",
+    "fatherId": "esau",
+    "motherId": "oholibamah",
+    "disambiguator": "Esau's son",
+    "summary": "Son of Esau and Oholibamah.",
+    "keyVerses": [
+      "Gen 36:5"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "timna",
+    "name": "Timna",
+    "sex": "f",
+    "summary": "Called Eliphaz's concubine, and the mother of Amalek. Genesis 36:22 also names a Timna in the family of Seir. The text does not say they are the same woman, so no father is assigned here.",
+    "keyVerses": [
+      "Gen 36:12",
+      "Gen 36:22"
+    ],
+    "spouseIds": [
+      "eliphaz"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "teman",
+    "name": "Teman",
+    "sex": "m",
+    "fatherId": "eliphaz",
+    "summary": "Son of Eliphaz and grandson of Esau and Adah. Genesis does not name his mother.",
+    "keyVerses": [
+      "Gen 36:11–12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "omar",
+    "name": "Omar",
+    "sex": "m",
+    "fatherId": "eliphaz",
+    "summary": "Son of Eliphaz and grandson of Esau and Adah. Genesis does not name his mother.",
+    "keyVerses": [
+      "Gen 36:11–12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "zepho",
+    "name": "Zepho",
+    "sex": "m",
+    "fatherId": "eliphaz",
+    "summary": "Son of Eliphaz and grandson of Esau and Adah. Genesis does not name his mother.",
+    "keyVerses": [
+      "Gen 36:11–12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "gatam",
+    "name": "Gatam",
+    "sex": "m",
+    "fatherId": "eliphaz",
+    "summary": "Son of Eliphaz and grandson of Esau and Adah. Genesis does not name his mother.",
+    "keyVerses": [
+      "Gen 36:11–12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "kenaz",
+    "name": "Kenaz",
+    "sex": "m",
+    "fatherId": "eliphaz",
+    "summary": "Son of Eliphaz and grandson of Esau and Adah. Genesis does not name his mother.",
+    "keyVerses": [
+      "Gen 36:11–12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "amalek",
+    "name": "Amalek",
+    "sex": "m",
+    "fatherId": "eliphaz",
+    "motherId": "timna",
+    "summary": "Son of Eliphaz and Timna, and a grandson of Esau. Genesis lists him with the sons of Adah.",
+    "keyVerses": [
+      "Gen 36:12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "nahath",
+    "name": "Nahath",
+    "sex": "m",
+    "fatherId": "reuel",
+    "summary": "Son of Reuel and grandson of Esau and Basemath.",
+    "keyVerses": [
+      "Gen 36:13"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "zerah-reuel",
+    "name": "Zerah",
+    "sex": "m",
+    "fatherId": "reuel",
+    "disambiguator": "Reuel's son",
+    "summary": "Son of Reuel and grandson of Esau and Basemath.",
+    "keyVerses": [
+      "Gen 36:13"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shammah",
+    "name": "Shammah",
+    "sex": "m",
+    "fatherId": "reuel",
+    "summary": "Son of Reuel and grandson of Esau and Basemath.",
+    "keyVerses": [
+      "Gen 36:13"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "mizzah",
+    "name": "Mizzah",
+    "sex": "m",
+    "fatherId": "reuel",
+    "summary": "Son of Reuel and grandson of Esau and Basemath.",
+    "keyVerses": [
+      "Gen 36:13"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jacob",
+    "name": "Jacob",
+    "hebrew": "יַעֲקֹב",
+    "sex": "m",
+    "fatherId": "isaac",
+    "motherId": "rebekah",
+    "branch": "spine",
+    "strip": true,
+    "alsoCalled": [
+      "Israel"
+    ],
+    "meaning": {
+      "text": "He comes out grasping Esau's heel, so he is named Jacob. At the Jabbok he is renamed Israel, because he has striven with God and with men and has prevailed.",
+      "basis": "genesis"
+    },
+    "summary": "Isaac and Rebekah's younger son, born when Isaac is 60. He buys Esau's birthright and, with Rebekah's help, receives the blessing Isaac meant for Esau. At Bethel he dreams of a stairway and the LORD's promise. He serves Laban twenty years and becomes the father of twelve sons and Dinah, by Leah, Rachel, Bilhah, and Zilpah. On the way home he is renamed Israel. He mourns Joseph, then moves to Egypt at 130 and dies at 147, after blessing his sons and Joseph's sons.",
+    "keyVerses": [
+      "Gen 25:26",
+      "Gen 28:10–22",
+      "Gen 32:22–28",
+      "Gen 47:9",
+      "Gen 47:28"
+    ],
+    "spouseIds": [
+      "leah",
+      "rachel",
+      "bilhah",
+      "zilpah"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "leah",
+    "name": "Leah",
+    "sex": "f",
+    "fatherId": "laban",
+    "summary": "Older daughter of Laban, and Jacob's wife. Laban gives her to Jacob on the wedding night in Rachel's place. She bears Reuben, Simeon, Levi, Judah, Issachar, Zebulun, and Dinah. Her servant Zilpah bears Gad and Asher. Jacob buries Leah in the cave of Machpelah.",
+    "keyVerses": [
+      "Gen 29:16–35",
+      "Gen 30:17–21",
+      "Gen 49:31"
+    ],
+    "spouseIds": [
+      "jacob"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "rachel",
+    "name": "Rachel",
+    "sex": "f",
+    "fatherId": "laban",
+    "summary": "Younger daughter of Laban. Jacob loves her and serves seven years for her, then another seven after Laban gives him Leah first. Rachel is without a child for a long time. Her servant Bilhah bears Dan and Naphtali. Rachel then bears Joseph, and later Benjamin. She dies on the road near Ephrath, that is Bethlehem, and Jacob buries her there.",
+    "keyVerses": [
+      "Gen 29:16–30",
+      "Gen 30:22–24",
+      "Gen 35:16–20"
+    ],
+    "spouseIds": [
+      "jacob"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "bilhah",
+    "name": "Bilhah",
+    "sex": "f",
+    "summary": "Rachel's servant. Rachel gives her to Jacob as a wife, and she bears Dan and Naphtali. Reuben later lies with Bilhah.",
+    "keyVerses": [
+      "Gen 30:1–8",
+      "Gen 35:22"
+    ],
+    "spouseIds": [
+      "jacob"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "zilpah",
+    "name": "Zilpah",
+    "sex": "f",
+    "summary": "Leah's servant. Leah gives her to Jacob as a wife, and she bears Gad and Asher.",
+    "keyVerses": [
+      "Gen 30:9–13"
+    ],
+    "spouseIds": [
+      "jacob"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "reuben",
+    "name": "Reuben",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "leah",
+    "summary": "Jacob and Leah's firstborn. He finds mandrakes in the field. He lies with Bilhah, his father's concubine. He tells his brothers not to kill Joseph. Jacob's later words over him recall that act.",
+    "keyVerses": [
+      "Gen 29:32",
+      "Gen 35:22",
+      "Gen 37:21–22",
+      "Gen 49:3–4"
+    ],
+    "meaning": {
+      "text": "Leah says the LORD has looked on her affliction.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "simeon",
+    "name": "Simeon",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "leah",
+    "summary": "Son of Jacob and Leah. With Levi he kills the men of Shechem after Dinah is assaulted. Joseph holds him in Egypt until Benjamin comes. Jacob's words over Simeon and Levi recall the violence.",
+    "keyVerses": [
+      "Gen 29:33",
+      "Gen 34:25–31",
+      "Gen 42:24",
+      "Gen 49:5–7"
+    ],
+    "meaning": {
+      "text": "Leah says the LORD has heard that she was unloved.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "levi",
+    "name": "Levi",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "leah",
+    "summary": "Son of Jacob and Leah. With Simeon he attacks Shechem. Father of Gershon, Kohath, and Merari, named in the list of those who go to Egypt.",
+    "keyVerses": [
+      "Gen 29:34",
+      "Gen 34:25–31",
+      "Gen 46:11"
+    ],
+    "meaning": {
+      "text": "Leah says this time her husband will be joined to her.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "judah",
+    "name": "Judah",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "leah",
+    "summary": "Son of Jacob and Leah. He suggests selling Joseph rather than killing him. He marries Shua's daughter, and his sons are Er, Onan, and Shelah. Tamar bears him Perez and Zerah. Later he offers himself in Benjamin's place. Jacob's words over him speak of a scepter and of the obedience of peoples.",
+    "keyVerses": [
+      "Gen 29:35",
+      "Gen 37:26–27",
+      "Gen 38",
+      "Gen 44:18–34",
+      "Gen 49:8–12"
+    ],
+    "meaning": {
+      "text": "Leah says she will praise the LORD.",
+      "basis": "genesis"
+    },
+    "spouseIds": [
+      "shuas-daughter"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "dan",
+    "name": "Dan",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "bilhah",
+    "summary": "Son of Jacob and Bilhah, Rachel's servant. Father of Hushim, named when the family goes to Egypt.",
+    "keyVerses": [
+      "Gen 30:4–6",
+      "Gen 46:23"
+    ],
+    "meaning": {
+      "text": "Rachel says God has judged her and given her a son.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "naphtali",
+    "name": "Naphtali",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "bilhah",
+    "summary": "Son of Jacob and Bilhah. His sons in the list of those who go to Egypt are Jahzeel, Guni, Jezer, and Shillem.",
+    "keyVerses": [
+      "Gen 30:7–8",
+      "Gen 46:24"
+    ],
+    "meaning": {
+      "text": "Rachel speaks of great wrestlings with her sister.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "gad",
+    "name": "Gad",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "zilpah",
+    "summary": "Son of Jacob and Zilpah, Leah's servant.",
+    "keyVerses": [
+      "Gen 30:9–11",
+      "Gen 46:16"
+    ],
+    "meaning": {
+      "text": "Leah names him Gad. She says fortune has come; older English Bibles say, “A troop comes.”",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "asher",
+    "name": "Asher",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "zilpah",
+    "summary": "Son of Jacob and Zilpah. Father of Imnah, Ishvah, Ishvi, and Beriah, and of their sister Serah.",
+    "keyVerses": [
+      "Gen 30:12–13",
+      "Gen 46:17"
+    ],
+    "meaning": {
+      "text": "Leah says she is happy, and daughters will call her blessed.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "issachar",
+    "name": "Issachar",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "leah",
+    "summary": "Son of Jacob and Leah, born after she bargains with Rachel over mandrakes.",
+    "keyVerses": [
+      "Gen 30:14–18",
+      "Gen 46:13"
+    ],
+    "meaning": {
+      "text": "Leah says God has given her her hire.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "zebulun",
+    "name": "Zebulun",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "leah",
+    "summary": "Son of Jacob and Leah. Dinah is born after him.",
+    "keyVerses": [
+      "Gen 30:19–20",
+      "Gen 46:14"
+    ],
+    "meaning": {
+      "text": "Leah says her husband will dwell with her, because she has borne him six sons.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "dinah",
+    "name": "Dinah",
+    "sex": "f",
+    "fatherId": "jacob",
+    "motherId": "leah",
+    "summary": "Daughter of Jacob and Leah. She goes out to see the women of the land. Shechem seizes her, and Simeon and Levi answer by killing the men of his city. She is named again among those connected with the move to Egypt. Genesis names no children of hers.",
+    "keyVerses": [
+      "Gen 30:21",
+      "Gen 34",
+      "Gen 46:15"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "joseph",
+    "name": "Joseph",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "rachel",
+    "summary": "Son of Jacob and Rachel, born in Paddan-aram. Jacob loves him and gives him a special robe. His brothers sell him into Egypt when he is 17. The LORD is with him in Potiphar's house and in prison. At 30 he is set over Egypt. He marries Asenath, and she bears Manasseh and Ephraim. He provides for his family in the famine and dies at 110, asking that his bones be carried up when God visits them.",
+    "keyVerses": [
+      "Gen 30:22–24",
+      "Gen 37:2–3",
+      "Gen 41:46",
+      "Gen 50:22–26"
+    ],
+    "branch": "spine",
+    "strip": true,
+    "hebrew": "יוֹסֵף",
+    "meaning": {
+      "text": "Rachel says God has taken away her reproach, and she asks the LORD to add another son.",
+      "basis": "genesis"
+    },
+    "spouseIds": [
+      "asenath"
+    ],
+    "kind": "person"
+  },
+  {
+    "id": "benjamin",
+    "name": "Benjamin",
+    "sex": "m",
+    "fatherId": "jacob",
+    "motherId": "rachel",
+    "summary": "Youngest son of Jacob and Rachel, born as Rachel dies near Ephrath, that is Bethlehem. Jacob keeps him home when the brothers first go to Egypt. Judah offers himself so the boy can return to their father. Joseph seats him beside him at the meal.",
+    "keyVerses": [
+      "Gen 35:16–18",
+      "Gen 42:4",
+      "Gen 43:29",
+      "Gen 44:33–34"
+    ],
+    "meaning": {
+      "text": "Rachel, dying, names him Ben-oni, son of my sorrow. Jacob names him Benjamin, son of the right hand.",
+      "basis": "genesis"
+    },
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shuas-daughter",
+    "name": "Shua's daughter",
+    "sex": "f",
+    "alsoCalled": [
+      "Bath-shua"
+    ],
+    "summary": "A Canaanite woman, daughter of a man named Shua. Judah marries her. She is the mother of Er, Onan, and Shelah. Genesis does not give her own name.",
+    "keyVerses": [
+      "Gen 38:2–5"
+    ],
+    "spouseIds": [
+      "judah"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "er",
+    "name": "Er",
+    "sex": "m",
+    "fatherId": "judah",
+    "motherId": "shuas-daughter",
+    "summary": "Judah's firstborn, by Shua's daughter. Judah gives him Tamar as a wife. Er is wicked in the LORD's sight, and the LORD puts him to death. He dies in Canaan and does not go to Egypt.",
+    "keyVerses": [
+      "Gen 38:3–7",
+      "Gen 46:12"
+    ],
+    "spouseIds": [
+      "tamar"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "onan",
+    "name": "Onan",
+    "sex": "m",
+    "fatherId": "judah",
+    "motherId": "shuas-daughter",
+    "summary": "Judah's second son. Judah tells him to raise up offspring for his brother Er. Onan refuses, and the LORD puts him to death. He dies in Canaan.",
+    "keyVerses": [
+      "Gen 38:4",
+      "Gen 38:8–10",
+      "Gen 46:12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shelah-judah",
+    "name": "Shelah",
+    "sex": "m",
+    "fatherId": "judah",
+    "motherId": "shuas-daughter",
+    "disambiguator": "Judah's son",
+    "summary": "Judah's third son, by Shua's daughter. Judah tells Tamar to wait until Shelah grows up, then does not give Shelah to her. Shelah goes with the family to Egypt.",
+    "keyVerses": [
+      "Gen 38:5",
+      "Gen 38:11",
+      "Gen 38:14",
+      "Gen 46:12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "tamar",
+    "name": "Tamar",
+    "sex": "f",
+    "summary": "Judah gives Tamar to his son Er as a wife. After Er and Onan die, Judah does not give her his remaining son, Shelah. She disguises herself, and Judah, not recognizing her, sleeps with her and leaves his seal, cord, and staff. When her pregnancy is known, he says she is more in the right than he is. She bears the twins Perez and Zerah.",
+    "keyVerses": [
+      "Gen 38:6–30"
+    ],
+    "spouseIds": [
+      "er"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "perez",
+    "name": "Perez",
+    "sex": "m",
+    "fatherId": "judah",
+    "motherId": "tamar",
+    "aliases": [
+      "Pharez"
+    ],
+    "meaning": {
+      "text": "The midwife says he has broken out, so he is named Perez, a breach.",
+      "basis": "genesis"
+    },
+    "summary": "Twin son of Judah and Tamar, born ahead of his brother Zerah, who had the scarlet thread. Father of Hezron and Hamul. He goes to Egypt in Jacob's household.",
+    "keyVerses": [
+      "Gen 38:27–30",
+      "Gen 46:12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "zerah-judah",
+    "name": "Zerah",
+    "sex": "m",
+    "fatherId": "judah",
+    "motherId": "tamar",
+    "aliases": [
+      "Zarah"
+    ],
+    "disambiguator": "Judah's son",
+    "summary": "Twin son of Judah and Tamar. A scarlet thread is tied on his hand, but Perez is born first. Not Reuel's son Zerah.",
+    "keyVerses": [
+      "Gen 38:27–30",
+      "Gen 46:12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hezron-perez",
+    "name": "Hezron",
+    "sex": "m",
+    "fatherId": "perez",
+    "disambiguator": "Perez's son",
+    "summary": "Son of Perez, named among those who go to Egypt. Not Reuben's son Hezron.",
+    "keyVerses": [
+      "Gen 46:12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hamul",
+    "name": "Hamul",
+    "sex": "m",
+    "fatherId": "perez",
+    "summary": "Son of Perez, named with his brother Hezron among those who go to Egypt.",
+    "keyVerses": [
+      "Gen 46:12"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "manasseh",
+    "name": "Manasseh",
+    "sex": "m",
+    "fatherId": "joseph",
+    "motherId": "asenath",
+    "meaning": {
+      "text": "Joseph says God has made him forget his hardship and his father's house.",
+      "basis": "genesis"
+    },
+    "summary": "Joseph's firstborn, son of Asenath, born in Egypt before the famine. Jacob blesses him but sets the younger Ephraim ahead of him, and takes both as his own sons.",
+    "keyVerses": [
+      "Gen 41:50–51",
+      "Gen 48:1–20"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ephraim",
+    "name": "Ephraim",
+    "sex": "m",
+    "fatherId": "joseph",
+    "motherId": "asenath",
+    "meaning": {
+      "text": "Joseph says God has made him fruitful in the land of his affliction.",
+      "basis": "genesis"
+    },
+    "summary": "Joseph's second son, born in Egypt to Asenath before the famine. Jacob crosses his hands and gives Ephraim the greater blessing, ahead of Manasseh. Joseph sees Ephraim's children to the third generation.",
+    "keyVerses": [
+      "Gen 41:50–52",
+      "Gen 48:14–20",
+      "Gen 50:23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "machir",
+    "name": "Machir",
+    "sex": "m",
+    "fatherId": "manasseh",
+    "summary": "Son of Manasseh. Joseph sees Machir's children brought up on his knees.",
+    "keyVerses": [
+      "Gen 50:23"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "lots-older-daughter",
+    "name": "Lot's older daughter",
+    "sex": "f",
+    "fatherId": "lot",
+    "summary": "Older daughter of Lot. Genesis does not give her name. She is the mother of Moab.",
+    "keyVerses": [
+      "Gen 19:30–37"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "lots-younger-daughter",
+    "name": "Lot's younger daughter",
+    "sex": "f",
+    "fatherId": "lot",
+    "summary": "Younger daughter of Lot. Genesis does not give her name. She is the mother of Ben-ammi.",
+    "keyVerses": [
+      "Gen 19:30–38"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "moab",
+    "name": "Moab",
+    "sex": "m",
+    "fatherId": "lot",
+    "motherId": "lots-older-daughter",
+    "summary": "Son of Lot and his older daughter. Genesis calls him the father of the Moabites.",
+    "keyVerses": [
+      "Gen 19:37"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ben-ammi",
+    "name": "Ben-ammi",
+    "sex": "m",
+    "fatherId": "lot",
+    "motherId": "lots-younger-daughter",
+    "aliases": [
+      "Benammi"
+    ],
+    "summary": "Son of Lot and his younger daughter. Genesis calls him the father of the Ammonites.",
+    "keyVerses": [
+      "Gen 19:38"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hanoch-reuben",
+    "name": "Hanoch",
+    "sex": "m",
+    "fatherId": "reuben",
+    "summary": "Named among the family of Reuben who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:9"
+    ],
+    "disambiguator": "Reuben's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "pallu",
+    "name": "Pallu",
+    "sex": "m",
+    "fatherId": "reuben",
+    "summary": "Named among the family of Reuben who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:9"
+    ],
+    "aliases": [
+      "Phallu"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hezron-reuben",
+    "name": "Hezron",
+    "sex": "m",
+    "fatherId": "reuben",
+    "summary": "Named among the family of Reuben who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:9"
+    ],
+    "disambiguator": "Reuben's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "carmi",
+    "name": "Carmi",
+    "sex": "m",
+    "fatherId": "reuben",
+    "summary": "Named among the family of Reuben who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:9"
+    ],
+    "disambiguator": "Reuben's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jemuel",
+    "name": "Jemuel",
+    "sex": "m",
+    "fatherId": "simeon",
+    "summary": "Named among the family of Simeon who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:10"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jamin",
+    "name": "Jamin",
+    "sex": "m",
+    "fatherId": "simeon",
+    "summary": "Named among the family of Simeon who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:10"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ohad",
+    "name": "Ohad",
+    "sex": "m",
+    "fatherId": "simeon",
+    "summary": "Named among the family of Simeon who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:10"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jachin",
+    "name": "Jachin",
+    "sex": "m",
+    "fatherId": "simeon",
+    "summary": "Named among the family of Simeon who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:10"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "zohar",
+    "name": "Zohar",
+    "sex": "m",
+    "fatherId": "simeon",
+    "summary": "Named among the family of Simeon who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:10"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shaul",
+    "name": "Shaul",
+    "sex": "m",
+    "fatherId": "simeon",
+    "summary": "Son of Simeon, identified as the son of a Canaanite woman. Genesis does not name her.",
+    "keyVerses": [
+      "Gen 46:10"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "gershon",
+    "name": "Gershon",
+    "sex": "m",
+    "fatherId": "levi",
+    "summary": "Named among the family of Levi who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:11"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "kohath",
+    "name": "Kohath",
+    "sex": "m",
+    "fatherId": "levi",
+    "summary": "Named among the family of Levi who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:11"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "merari",
+    "name": "Merari",
+    "sex": "m",
+    "fatherId": "levi",
+    "summary": "Named among the family of Levi who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:11"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "tola",
+    "name": "Tola",
+    "sex": "m",
+    "fatherId": "issachar",
+    "summary": "Named among the family of Issachar who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:13"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "puvah",
+    "name": "Puvah",
+    "sex": "m",
+    "fatherId": "issachar",
+    "summary": "Named among the family of Issachar who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:13"
+    ],
+    "aliases": [
+      "Phuvah"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "job-issachar",
+    "name": "Job",
+    "sex": "m",
+    "fatherId": "issachar",
+    "summary": "Son of Issachar, named in Genesis 46:13. English Bibles spell this name Job, Jashub, or Yob.",
+    "keyVerses": [
+      "Gen 46:13"
+    ],
+    "aliases": [
+      "Jashub",
+      "Yob"
+    ],
+    "disambiguator": "Issachar's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shimron",
+    "name": "Shimron",
+    "sex": "m",
+    "fatherId": "issachar",
+    "summary": "Named among the family of Issachar who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:13"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "sered",
+    "name": "Sered",
+    "sex": "m",
+    "fatherId": "zebulun",
+    "summary": "Named among the family of Zebulun who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:14"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "elon",
+    "name": "Elon",
+    "sex": "m",
+    "fatherId": "zebulun",
+    "summary": "Named among the family of Zebulun who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:14"
+    ],
+    "disambiguator": "Zebulun's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jahleel",
+    "name": "Jahleel",
+    "sex": "m",
+    "fatherId": "zebulun",
+    "summary": "Named among the family of Zebulun who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:14"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ziphion",
+    "name": "Ziphion",
+    "sex": "m",
+    "fatherId": "gad",
+    "summary": "Named among the family of Gad who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "haggi",
+    "name": "Haggi",
+    "sex": "m",
+    "fatherId": "gad",
+    "summary": "Named among the family of Gad who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shuni",
+    "name": "Shuni",
+    "sex": "m",
+    "fatherId": "gad",
+    "summary": "Named among the family of Gad who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ezbon",
+    "name": "Ezbon",
+    "sex": "m",
+    "fatherId": "gad",
+    "summary": "Named among the family of Gad who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "eri",
+    "name": "Eri",
+    "sex": "m",
+    "fatherId": "gad",
+    "summary": "Named among the family of Gad who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "arodi",
+    "name": "Arodi",
+    "sex": "m",
+    "fatherId": "gad",
+    "summary": "Named among the family of Gad who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "areli",
+    "name": "Areli",
+    "sex": "m",
+    "fatherId": "gad",
+    "summary": "Named among the family of Gad who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:16"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "imnah",
+    "name": "Imnah",
+    "sex": "m",
+    "fatherId": "asher",
+    "summary": "Named among the family of Asher who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:17"
+    ],
+    "aliases": [
+      "Jimnah"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ishvah",
+    "name": "Ishvah",
+    "sex": "m",
+    "fatherId": "asher",
+    "summary": "Named among the family of Asher who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:17"
+    ],
+    "aliases": [
+      "Ishuah"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ishvi",
+    "name": "Ishvi",
+    "sex": "m",
+    "fatherId": "asher",
+    "summary": "Named among the family of Asher who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:17"
+    ],
+    "aliases": [
+      "Isui"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "beriah",
+    "name": "Beriah",
+    "sex": "m",
+    "fatherId": "asher",
+    "summary": "Named among the family of Asher who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:17"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "serah",
+    "name": "Serah",
+    "sex": "f",
+    "fatherId": "asher",
+    "summary": "Daughter of Asher, sister of Imnah, Ishvah, Ishvi, and Beriah. Named in the list of Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:17"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "heber",
+    "name": "Heber",
+    "sex": "m",
+    "fatherId": "beriah",
+    "summary": "Named among the family of Beriah who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:17"
+    ],
+    "disambiguator": "Beriah's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "malchiel",
+    "name": "Malchiel",
+    "sex": "m",
+    "fatherId": "beriah",
+    "summary": "Named among the family of Beriah who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:17"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "hushim",
+    "name": "Hushim",
+    "sex": "m",
+    "fatherId": "dan",
+    "summary": "Named among the family of Dan who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:23"
+    ],
+    "disambiguator": "Dan's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jahzeel",
+    "name": "Jahzeel",
+    "sex": "m",
+    "fatherId": "naphtali",
+    "summary": "Named among the family of Naphtali who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:24"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "guni",
+    "name": "Guni",
+    "sex": "m",
+    "fatherId": "naphtali",
+    "summary": "Named among the family of Naphtali who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:24"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "jezer",
+    "name": "Jezer",
+    "sex": "m",
+    "fatherId": "naphtali",
+    "summary": "Named among the family of Naphtali who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:24"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "shillem",
+    "name": "Shillem",
+    "sex": "m",
+    "fatherId": "naphtali",
+    "summary": "Named among the family of Naphtali who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:24"
+    ],
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "bela",
+    "name": "Bela",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "aliases": [
+      "Belah"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "becher",
+    "name": "Becher",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ashbel",
+    "name": "Ashbel",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "gera",
+    "name": "Gera",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "naaman",
+    "name": "Naaman",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ehi",
+    "name": "Ehi",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "rosh",
+    "name": "Rosh",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "muppim",
+    "name": "Muppim",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "huppim",
+    "name": "Huppim",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  },
+  {
+    "id": "ard",
+    "name": "Ard",
+    "sex": "m",
+    "fatherId": "benjamin",
+    "summary": "Named among the family of Benjamin who belong to Jacob's house in Egypt.",
+    "keyVerses": [
+      "Gen 46:21"
+    ],
+    "disambiguator": "Benjamin's son",
+    "kind": "person",
+    "branch": "side"
+  }
+]

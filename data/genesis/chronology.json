@@ -1,0 +1,133 @@
+{
+  "creation": { "personId": "adam", "year": 0, "ref": "Gen 1:1" },
+  "begettings": [
+    { "parentId": "adam", "childId": "seth", "age": 130, "ref": "Gen 5:3" },
+    { "parentId": "seth", "childId": "enosh", "age": 105, "ref": "Gen 5:6" },
+    { "parentId": "enosh", "childId": "kenan", "age": 90, "ref": "Gen 5:9" },
+    { "parentId": "kenan", "childId": "mahalalel", "age": 70, "ref": "Gen 5:12" },
+    { "parentId": "mahalalel", "childId": "jared", "age": 65, "ref": "Gen 5:15" },
+    { "parentId": "jared", "childId": "enoch", "age": 162, "ref": "Gen 5:18" },
+    { "parentId": "enoch", "childId": "methuselah", "age": 65, "ref": "Gen 5:21" },
+    { "parentId": "methuselah", "childId": "lamech", "age": 187, "ref": "Gen 5:25" },
+    { "parentId": "lamech", "childId": "noah", "age": 182, "ref": "Gen 5:28" },
+    { "parentId": "arphaxad", "childId": "shelah", "age": 35, "ref": "Gen 11:12" },
+    { "parentId": "shelah", "childId": "eber", "age": 30, "ref": "Gen 11:14" },
+    { "parentId": "eber", "childId": "peleg", "age": 34, "ref": "Gen 11:16" },
+    { "parentId": "peleg", "childId": "reu", "age": 30, "ref": "Gen 11:18" },
+    { "parentId": "reu", "childId": "serug", "age": 32, "ref": "Gen 11:20" },
+    { "parentId": "serug", "childId": "nahor-elder", "age": 30, "ref": "Gen 11:22" },
+    { "parentId": "nahor-elder", "childId": "terah", "age": 29, "ref": "Gen 11:24" },
+    { "parentId": "terah", "childId": "abraham", "age": 70, "ref": "Gen 11:26" },
+    { "parentId": "abraham", "childId": "ishmael", "age": 86, "ref": "Gen 16:16" },
+    { "parentId": "abraham", "childId": "isaac", "age": 100, "ref": "Gen 21:5" },
+    { "parentId": "isaac", "childId": "esau", "age": 60, "ref": "Gen 25:26" },
+    { "parentId": "isaac", "childId": "jacob", "age": 60, "ref": "Gen 25:26" }
+  ],
+  "lifespans": [
+    { "personId": "adam", "years": 930, "ref": "Gen 5:5", "end": "died", "ageAtBegetting": 130, "yearsAfter": 800 },
+    { "personId": "seth", "years": 912, "ref": "Gen 5:8", "end": "died", "ageAtBegetting": 105, "yearsAfter": 807 },
+    { "personId": "enosh", "years": 905, "ref": "Gen 5:11", "end": "died", "ageAtBegetting": 90, "yearsAfter": 815 },
+    { "personId": "kenan", "years": 910, "ref": "Gen 5:14", "end": "died", "ageAtBegetting": 70, "yearsAfter": 840 },
+    { "personId": "mahalalel", "years": 895, "ref": "Gen 5:17", "end": "died", "ageAtBegetting": 65, "yearsAfter": 830 },
+    { "personId": "jared", "years": 962, "ref": "Gen 5:20", "end": "died", "ageAtBegetting": 162, "yearsAfter": 800 },
+    { "personId": "enoch", "years": 365, "ref": "Gen 5:23-24", "end": "taken", "ageAtBegetting": 65, "yearsAfter": 300 },
+    { "personId": "methuselah", "years": 969, "ref": "Gen 5:27", "end": "died", "ageAtBegetting": 187, "yearsAfter": 782 },
+    { "personId": "lamech", "years": 777, "ref": "Gen 5:31", "end": "died", "ageAtBegetting": 182, "yearsAfter": 595 },
+    { "personId": "noah", "years": 950, "ref": "Gen 9:29", "end": "died", "ageAtFlood": 600, "yearsAfterFlood": 350 },
+    { "personId": "shem", "years": 600, "ref": "Gen 11:10-11", "end": "died", "ageAtBegetting": 100, "yearsAfter": 500 },
+    { "personId": "arphaxad", "years": 438, "ref": "Gen 11:12-13", "end": "died", "ageAtBegetting": 35, "yearsAfter": 403 },
+    { "personId": "shelah", "years": 433, "ref": "Gen 11:14-15", "end": "died", "ageAtBegetting": 30, "yearsAfter": 403 },
+    { "personId": "eber", "years": 464, "ref": "Gen 11:16-17", "end": "died", "ageAtBegetting": 34, "yearsAfter": 430 },
+    { "personId": "peleg", "years": 239, "ref": "Gen 11:18-19", "end": "died", "ageAtBegetting": 30, "yearsAfter": 209 },
+    { "personId": "reu", "years": 239, "ref": "Gen 11:20-21", "end": "died", "ageAtBegetting": 32, "yearsAfter": 207 },
+    { "personId": "serug", "years": 230, "ref": "Gen 11:22-23", "end": "died", "ageAtBegetting": 30, "yearsAfter": 200 },
+    { "personId": "nahor-elder", "years": 148, "ref": "Gen 11:24-25", "end": "died", "ageAtBegetting": 29, "yearsAfter": 119 },
+    { "personId": "terah", "years": 205, "ref": "Gen 11:32", "end": "died" },
+    { "personId": "abraham", "years": 175, "ref": "Gen 25:7", "end": "died" },
+    { "personId": "sarah", "years": 127, "ref": "Gen 23:1", "end": "died" },
+    { "personId": "ishmael", "years": 137, "ref": "Gen 25:17", "end": "died" },
+    { "personId": "isaac", "years": 180, "ref": "Gen 35:28", "end": "died" },
+    { "personId": "jacob", "years": 147, "ref": "Gen 47:28", "end": "died" },
+    { "personId": "joseph", "years": 110, "ref": "Gen 50:26", "end": "died" }
+  ],
+  "flood": { "personId": "noah", "age": 600, "ref": "Gen 7:6" },
+  "arkDry": { "personId": "noah", "age": 601, "ref": "Gen 8:13-14" },
+  "shemArphaxad": { "shemAge": 100, "yearsAfterFlood": 2, "ref": "Gen 11:10" },
+  "sarah": {
+    "ageAtIsaacBirth": 90,
+    "ref": "Gen 17:17",
+    "promiseRef": "Gen 17:1",
+    "isaacBirthRef": "Gen 21:5"
+  },
+  "joseph": {
+    "ageBeforePharaoh": 30,
+    "ageBeforePharaohRef": "Gen 41:46",
+    "yearsOfPlenty": 7,
+    "yearsOfPlentyRef": "Gen 41:29-30",
+    "famineYearsElapsed": 2,
+    "famineYearsElapsedRef": "Gen 45:6",
+    "jacobAgeAtArrival": 130,
+    "jacobAgeAtArrivalRef": "Gen 47:9"
+  },
+  "laban": {
+    "yearsForDaughters": 14,
+    "yearsForFlocks": 6,
+    "totalYears": 20,
+    "ref": "Gen 31:41",
+    "josephBornRef": "Gen 30:25"
+  },
+  "jacobInEgypt": { "years": 17, "ref": "Gen 47:28" },
+  "ageFacts": [
+    { "id": "call-abram", "personId": "abraham", "age": 75, "ref": "Gen 12:4" },
+    { "id": "covenant-17", "personId": "abraham", "age": 99, "ref": "Gen 17:1" },
+    { "id": "rebekah", "personId": "isaac", "age": 40, "ref": "Gen 25:20" },
+    { "id": "esau-marries", "personId": "esau", "age": 40, "ref": "Gen 26:34" },
+    { "id": "joseph-sold", "personId": "joseph", "age": 17, "ref": "Gen 37:2" },
+    { "id": "joseph-rise", "personId": "joseph", "age": 30, "ref": "Gen 41:46" },
+    { "id": "family-egypt", "personId": "jacob", "age": 130, "ref": "Gen 47:9" }
+  ],
+  "bcView": {
+    "name": "Ussher",
+    "creationBc": 4004,
+    "label": "One traditional reading (Ussher), from these Masoretic ages",
+    "caution": "Genesis gives no BC dates. This subtracts the Anno Mundi year from 4004 BC, the creation year used by James Ussher. Other ancient texts and other readings differ by centuries."
+  },
+  "notes": [
+    {
+      "title": "What the years mean",
+      "text": "The years are Anno Mundi: years from Creation. Creation is year 0, so an age of 130 is year 130. They are not taken from an outside history book. They are added up from the ages in Genesis, in the Hebrew text behind most English Bibles (the Masoretic Text)."
+    },
+    {
+      "title": "One text's ages",
+      "text": "Other ancient copies give different ages. In the Greek Septuagint, several ancestors are older when their sons are born, and the span from Creation to Abraham is much longer. This app does not mix those numbers in. It uses one text and shows the sum."
+    },
+    {
+      "title": "Shem, Ham, and Japheth",
+      "text": "Genesis 5:32 says Noah was 500 when he fathered Shem, Ham, and Japheth. It does not give each son his own year. Genesis 11:10 is specific about Shem: he was 100 when Arphaxad was born, two years after the flood. The flood is Noah's 600th year (Genesis 7:6). Arphaxad is born in the flood year plus 2, and Shem is born 100 years before that, when Noah is 502. Ham and Japheth are not given their own years. Genesis 9:24 calls Ham the youngest, and Genesis 10:21 can be read as calling Japheth the elder."
+    },
+    {
+      "title": "Abram's birth",
+      "text": "Genesis 11:26 says Terah was 70 when he fathered Abram, Nahor, and Haran. It does not say which son was born that year. This timeline dates Abram's birth then (AM 1948), which is how these ages have usually been added. Nahor and Haran are not given their own years. There is a rough edge inside Genesis: chapter 11 tells of Terah's death at 205 before chapter 12 tells of Abram leaving Haran at 75. If Abram was born when Terah was 70, Terah was 145 when Abram left and still had 60 years to live. This app follows the stated ages and does not move them to match the story order."
+    },
+    {
+      "title": "Sarah",
+      "text": "Genesis 17:17 names Sarah as ninety and Abraham as a hundred when a son is promised. Abraham is 99 in Genesis 17:1 and 100 at the birth (Genesis 21:5). This timeline counts Sarah as 90 at Isaac's birth. If she was already 90 when the promise was spoken, her birth is one year earlier. Her 127 years are stated (Genesis 23:1). Because the birth year is a reading of the promise, her dates are marked as worked out."
+    },
+    {
+      "title": "Joseph, and the years with Laban",
+      "text": "Genesis never says in one verse that Joseph was born when Jacob was 91. Joseph is 30 when he enters Pharaoh's service (Genesis 41:46). Seven years of plenty follow, and the family arrives in the second year of the famine (Genesis 45:6), when Joseph is 39. Jacob tells Pharaoh he is 130 (Genesis 47:9). Jacob was 91 when Joseph was born. Jacob says he served fourteen years for his daughters and six for the flocks (Genesis 31:41). Joseph's birth is told when Jacob asks to leave, after those years for the daughters (Genesis 30:25). This timeline reads the birth as the end of the fourteen years, and the journey home as six years later. That is marked worked out, because it uses the order of the story as well as the ages."
+    },
+    {
+      "title": "Years this app does not invent",
+      "text": "If Genesis gives no age, the card says the year is not stated. The binding of Isaac, the tower of Babel, Dinah, the sale of the birthright, and the stolen blessing are in that group. A phrase like Before AM 130 is only a limit. Seth is born when Adam is 130, and Abel is already dead. It is not a date for Cain and Abel."
+    },
+    {
+      "title": "The BC dates",
+      "text": "Genesis does not use BC dates. The smaller dates are one traditional conversion: Creation in 4004 BC, then subtract the Anno Mundi year. On that reading the flood is about 2348 BC and Abram is born about 2056 BC. It is one conservative reading of these Masoretic ages, not a settled historical date. Other readers differ by centuries. Years Genesis does not give are not assigned a BC date."
+    },
+    {
+      "title": "When the chapter and the years disagree",
+      "text": "Genesis sometimes records a death before births that the ages place earlier. Abraham dies at 175, when the twins are already 15, but chapter 25 tells of his death before their birth. Isaac dies at 180, after Joseph has been sold, but the notice stands at the end of chapter 35. The cards follow the years and say so when the chapter order differs. On these numbers Methuselah's life ends in the flood year, and Shem is still alive after Abraham dies. The lifespan view shows both."
+    }
+  ]
+}

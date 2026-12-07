@@ -1,0 +1,773 @@
+[
+  {
+    "id": "creation",
+    "title": "Creation",
+    "era": "primeval",
+    "order": 10,
+    "refs": [
+      "Gen 1–2"
+    ],
+    "personIds": [
+      "adam",
+      "eve"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "adam-birth"
+    },
+    "summary": "In the beginning God creates the heavens and the earth. Across six days he makes light, sky, land and sea, plants, the sun and moon and stars, living creatures, and humans, male and female, in his image. He rests on the seventh day and blesses it. Genesis then tells of a garden in Eden, the man formed from the dust, and the woman made from his side. They may eat from the garden, but not from the tree of the knowledge of good and evil."
+  },
+  {
+    "id": "fall",
+    "title": "The garden and the exile",
+    "era": "primeval",
+    "order": 20,
+    "refs": [
+      "Gen 3"
+    ],
+    "personIds": [
+      "adam",
+      "eve"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "Genesis places this after the garden is planted and before Cain and Abel. It gives no year."
+    },
+    "summary": "The serpent questions God's command. The woman and the man eat the fruit he had forbidden. They hide. God speaks judgment: pain in childbearing, a ground that resists their work, and a return to dust. He clothes them with skins and sends them out of the garden. The man names his wife Eve, because she is the mother of all living."
+  },
+  {
+    "id": "cain-abel",
+    "title": "Cain and Abel",
+    "era": "primeval",
+    "order": 30,
+    "refs": [
+      "Gen 4:1–16"
+    ],
+    "personIds": [
+      "adam",
+      "eve",
+      "cain",
+      "abel",
+      "seth"
+    ],
+    "when": {
+      "type": "bounded",
+      "bound": "before",
+      "personId": "seth",
+      "note": "Seth is born when Adam is 130, and Eve says God has appointed him in Abel's place. Abel is already dead. Genesis does not date the murder itself."
+    },
+    "summary": "Eve bears Cain, then Abel. Abel keeps flocks. Cain works the ground. Both bring offerings. The LORD regards Abel and his offering, but not Cain and his. Cain kills Abel in the field. God sets a mark on Cain so that no one will kill him, and Cain settles in the land of Nod, east of Eden."
+  },
+  {
+    "id": "enoch",
+    "title": "Enoch walks with God",
+    "era": "primeval",
+    "order": 40,
+    "refs": [
+      "Gen 5:21–24"
+    ],
+    "personIds": [
+      "enoch",
+      "methuselah",
+      "jared"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "enoch-death"
+    },
+    "summary": "Enoch is Jared's son and Methuselah's father. After Methuselah is born, Enoch walks with God for three hundred years, and has other sons and daughters. All his days are 365 years. The list says he walked with God, and he was not, for God took him. Unlike the others in Genesis 5, it does not say that he died."
+  },
+  {
+    "id": "flood",
+    "title": "The flood",
+    "era": "primeval",
+    "order": 50,
+    "refs": [
+      "Gen 6–8"
+    ],
+    "personIds": [
+      "noah",
+      "shem",
+      "ham",
+      "japheth"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "flood"
+    },
+    "summary": "God sees that the earth is filled with violence. He tells Noah, a righteous man who walks with God, to build an ark. Noah does as God commands. He goes in with his wife, his sons, and his sons' wives, and with the animals God brings. In Noah's 600th year the waters cover the earth. The ark rests on the mountains of Ararat. When the ground is dry, God tells them to come out. Genesis does not name the wives."
+  },
+  {
+    "id": "noah-covenant",
+    "title": "God's covenant with Noah",
+    "era": "primeval",
+    "order": 60,
+    "refs": [
+      "Gen 8:20–9:17"
+    ],
+    "personIds": [
+      "noah",
+      "shem",
+      "ham",
+      "japheth"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "noah-covenant"
+    },
+    "summary": "Noah builds an altar and offers sacrifices. The LORD says he will not again curse the ground because of humans, or strike down every living thing by a flood. He blesses Noah and his sons and tells them to be fruitful and fill the earth. He gives them animals for food, and he forbids eating flesh with its life, that is, its blood. Whoever sheds human blood will answer for it, because God made humans in his image. The bow in the clouds is the sign of this covenant."
+  },
+  {
+    "id": "noah-sons",
+    "title": "Noah, Ham, and Canaan",
+    "era": "primeval",
+    "order": 70,
+    "refs": [
+      "Gen 9:18–29"
+    ],
+    "personIds": [
+      "noah",
+      "shem",
+      "ham",
+      "japheth",
+      "canaan"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "This follows the flood and the covenant. Genesis does not give it a separate year. Noah then lives 350 more years and dies at 950."
+    },
+    "summary": "Noah plants a vineyard, drinks the wine, and lies uncovered in his tent. Ham, the father of Canaan, sees him and tells his two brothers. Shem and Japheth cover Noah without looking. When Noah wakes he speaks a curse over Canaan and blessings over Shem and Japheth. Noah lives 350 years after the flood and dies at 950."
+  },
+  {
+    "id": "babel",
+    "title": "The city called Babel",
+    "era": "primeval",
+    "order": 80,
+    "refs": [
+      "Gen 11:1–9"
+    ],
+    "personIds": [],
+    "when": {
+      "type": "unspecified",
+      "note": "Genesis does not date the city and the tower. It also does not say that this happened in Peleg's lifetime, though Peleg's name is tied to the earth being divided (Genesis 10:25)."
+    },
+    "summary": "The whole earth has one language. People settle in a plain in Shinar and plan a city and a tower with its top in the heavens, to make a name and not be scattered. The LORD confuses their language so they cannot understand one another, and he scatters them. The place is called Babel, because there he confounds the language of the whole earth. No builder is named."
+  },
+  {
+    "id": "call-abram",
+    "title": "The call of Abram",
+    "era": "abraham",
+    "order": 90,
+    "refs": [
+      "Gen 11:31–12:9"
+    ],
+    "personIds": [
+      "terah",
+      "abraham",
+      "sarah",
+      "lot"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "call-abram"
+    },
+    "summary": "Terah takes Abram, Sarai, and Lot from Ur of the Chaldeans toward Canaan, and the family settles in Haran. The LORD then calls Abram to leave his country and his father's house for a land he will show him. He promises to make of him a great nation, to bless him, and to bless all the families of the earth through him. Abram goes. He is 75. He travels through Canaan, and the LORD promises the land to his offspring. Abram builds altars there."
+  },
+  {
+    "id": "abram-lot",
+    "title": "Egypt, Lot, and Melchizedek",
+    "era": "abraham",
+    "order": 100,
+    "refs": [
+      "Gen 12:10–14:24"
+    ],
+    "personIds": [
+      "abraham",
+      "sarah",
+      "lot",
+      "melchizedek"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "These chapters follow the call and come before the covenant of Genesis 15. Genesis gives no ages in them."
+    },
+    "summary": "A famine sends Abram and Sarai to Egypt. Abram says Sarai is his sister. Pharaoh takes her into his house, then sends them away when he learns she is Abram's wife. Back in Canaan the land cannot feed both Abram's flocks and Lot's. Lot chooses the Jordan valley and moves his tents as far as Sodom. Kings raid the valley and take Lot. Abram and his trained men bring him back. Melchizedek, king of Salem and priest of God Most High, blesses Abram, and Abram gives him a tenth."
+  },
+  {
+    "id": "covenant-gen15",
+    "title": "The covenant promise",
+    "era": "abraham",
+    "order": 110,
+    "refs": [
+      "Gen 15"
+    ],
+    "personIds": [
+      "abraham",
+      "eliezer"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "Genesis tells this after Abram's return from the rescue of Lot and before Ishmael's birth. It gives no age."
+    },
+    "summary": "The word of the LORD comes to Abram in a vision. Abram asks what he will be given, since he is childless and Eliezer of Damascus, a man of his house, is his heir. The LORD says a son from Abram's own body will be the heir, and that his offspring will be as many as the stars. Abram believes, and it is counted to him as righteousness. God makes a covenant: Abram's offspring will be strangers for four hundred years, and God will give them the land from the river of Egypt to the Euphrates. A smoking fire pot and a flaming torch pass between the pieces."
+  },
+  {
+    "id": "hagar-ishmael",
+    "title": "Hagar and Ishmael",
+    "era": "abraham",
+    "order": 120,
+    "refs": [
+      "Gen 16"
+    ],
+    "personIds": [
+      "abraham",
+      "sarah",
+      "hagar",
+      "ishmael"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "ishmael-birth"
+    },
+    "summary": "Sarai has had no child. After Abram has lived ten years in Canaan, she gives him Hagar, her Egyptian servant, as a wife. When Hagar conceives, Sarai deals harshly with her and Hagar runs away. The angel of the LORD finds Hagar, tells her to return, and says her son will be named Ishmael, because the LORD has listened to her affliction. Abram is 86 when Ishmael is born."
+  },
+  {
+    "id": "covenant-gen17",
+    "title": "New names, and a sign",
+    "era": "abraham",
+    "order": 130,
+    "refs": [
+      "Gen 17"
+    ],
+    "personIds": [
+      "abraham",
+      "sarah",
+      "ishmael"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "covenant-17"
+    },
+    "summary": "When Abram is 99, the LORD appears and confirms the covenant. Abram's name becomes Abraham, a father of many nations. Sarai's name becomes Sarah. God promises a son by Sarah, to be named Isaac, at this set time next year. Circumcision is the sign. Abraham obeys that day. He is 99, and Ishmael his son is 13."
+  },
+  {
+    "id": "sodom",
+    "title": "Sodom and Gomorrah",
+    "era": "abraham",
+    "order": 140,
+    "refs": [
+      "Gen 18–19"
+    ],
+    "personIds": [
+      "abraham",
+      "sarah",
+      "lot",
+      "lots-older-daughter",
+      "lots-younger-daughter",
+      "moab",
+      "ben-ammi"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "sodom"
+    },
+    "summary": "The LORD appears to Abraham by the oaks of Mamre. Sarah is promised a son within a year, and she laughs. Abraham then asks whether the LORD will spare the cities if righteous people are found there. Two angels come to Sodom. Lot receives them. The men of the city surround the house and demand that the guests be brought out to them. Lot, his wife, and their two daughters are led out. Lot's wife looks back and becomes a pillar of salt. The LORD overthrows Sodom and Gomorrah. Lot's daughters later bear Moab and Ben-ammi."
+  },
+  {
+    "id": "isaac-birth",
+    "title": "Isaac is born",
+    "era": "abraham",
+    "order": 150,
+    "refs": [
+      "Gen 20–21"
+    ],
+    "personIds": [
+      "abraham",
+      "sarah",
+      "isaac",
+      "hagar",
+      "ishmael"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "isaac-birth"
+    },
+    "summary": "Before the birth, Abraham sojourns in Gerar and says Sarah is his sister. God warns Abimelech, and Abimelech returns her. Then the LORD visits Sarah as he said, and she bears a son. Abraham names him Isaac and circumcises him at eight days. Abraham is 100. Sarah says God has made laughter for her. At the feast when Isaac is weaned, Sarah has Hagar and Ishmael sent away. God tells Abraham to listen to her, and also promises a nation for Ishmael. An angel meets Hagar in the wilderness."
+  },
+  {
+    "id": "binding",
+    "title": "The binding of Isaac",
+    "era": "abraham",
+    "order": 160,
+    "refs": [
+      "Gen 22:1–19"
+    ],
+    "personIds": [
+      "abraham",
+      "isaac"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "Genesis does not say how old Isaac was. The story is told after his birth and before Sarah's death."
+    },
+    "summary": "God tests Abraham and tells him to take Isaac, the son he loves, to the land of Moriah and offer him there as a burnt offering. Abraham goes. Isaac asks where the lamb is. Abraham says God will provide the lamb. Abraham binds Isaac and takes the knife. The angel of the LORD stops him. A ram caught in a thicket is offered instead. The promise of many offspring, and of blessing for the nations, is spoken again."
+  },
+  {
+    "id": "sarah-death",
+    "title": "Sarah dies",
+    "era": "abraham",
+    "order": 170,
+    "refs": [
+      "Gen 23"
+    ],
+    "personIds": [
+      "abraham",
+      "sarah"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "sarah-death"
+    },
+    "summary": "Sarah dies at 127, at Kiriath-arba, that is Hebron, in Canaan. Abraham mourns and asks the Hittites for a burial place. He buys the cave of Machpelah and the field around it from Ephron the Hittite, in the hearing of the city. He buries Sarah there. It is the first ground Abraham owns in the land."
+  },
+  {
+    "id": "rebekah",
+    "title": "Rebekah",
+    "era": "abraham",
+    "order": 180,
+    "refs": [
+      "Gen 24"
+    ],
+    "personIds": [
+      "abraham",
+      "isaac",
+      "rebekah",
+      "laban",
+      "bethuel"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "rebekah"
+    },
+    "summary": "Abraham sends his servant to his own relatives for a wife for Isaac, not from the Canaanites, and not to take Isaac back there. At a well the servant prays. Rebekah, daughter of Bethuel and sister of Laban, waters him and his camels. She agrees to go. Isaac brings her into his mother Sarah's tent and loves her. He is 40 when he marries her."
+  },
+  {
+    "id": "abraham-death",
+    "title": "Abraham dies",
+    "era": "abraham",
+    "order": 190,
+    "refs": [
+      "Gen 25:1–11"
+    ],
+    "personIds": [
+      "abraham",
+      "isaac",
+      "ishmael",
+      "keturah"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "abraham-death"
+    },
+    "summary": "Abraham takes another wife, Keturah, and she bears him six sons. He gives gifts to the sons of his concubines and sends them away from Isaac, to the east. He dies at 175. Isaac and Ishmael bury him in the cave of Machpelah with Sarah. By these ages the twins have already been born: Isaac was 60 at their birth and is 75 when Abraham dies. Genesis tells of the death before it tells of their birth."
+  },
+  {
+    "id": "twins",
+    "title": "Jacob and Esau are born",
+    "era": "isaac",
+    "order": 200,
+    "refs": [
+      "Gen 25:19–26"
+    ],
+    "personIds": [
+      "isaac",
+      "rebekah",
+      "esau",
+      "jacob"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "jacob-birth"
+    },
+    "summary": "Isaac prays for Rebekah, because she has no children. The children struggle before they are born. The LORD tells Rebekah that two nations are in her womb and the older will serve the younger. Esau comes out first, red and hairy. Jacob comes out grasping Esau's heel. Isaac is 60."
+  },
+  {
+    "id": "birthright",
+    "title": "Esau sells the birthright",
+    "era": "isaac",
+    "order": 210,
+    "refs": [
+      "Gen 25:27–34"
+    ],
+    "personIds": [
+      "esau",
+      "jacob",
+      "isaac",
+      "rebekah"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "Genesis says this happened when the boys had grown up. It does not give their ages or a year."
+    },
+    "summary": "Esau becomes a skillful hunter, a man of the field. Jacob is quiet, living in the tents. Isaac loves Esau. Rebekah loves Jacob. One day Esau comes in exhausted and asks Jacob for the red stew. Jacob asks him first to sell the birthright. Esau swears it away, eats, and goes. Genesis says he despised his birthright. He is also called Edom, from the red stew."
+  },
+  {
+    "id": "esau-marries",
+    "title": "Isaac in Gerar, and Esau's marriages",
+    "era": "isaac",
+    "order": 220,
+    "refs": [
+      "Gen 26"
+    ],
+    "personIds": [
+      "isaac",
+      "rebekah",
+      "esau"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "esau-marries"
+    },
+    "summary": "During a famine Isaac sojourns in Gerar. The LORD repeats the promise of land and offspring. Isaac says Rebekah is his sister. When Abimelech sees that she is Isaac's wife, he warns the people not to touch her. Isaac's servants dig wells. When Esau is 40 he marries Judith, daughter of Beeri the Hittite, and Basemath, daughter of Elon the Hittite. They make life bitter for Isaac and Rebekah. Genesis 36 later lists Esau's wives under other names and does not explain the difference."
+  },
+  {
+    "id": "blessing",
+    "title": "Isaac blesses Jacob",
+    "era": "isaac",
+    "order": 230,
+    "refs": [
+      "Gen 27"
+    ],
+    "personIds": [
+      "isaac",
+      "rebekah",
+      "jacob",
+      "esau"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "Genesis does not say how old Isaac or Jacob was. The story moves straight from this blessing to Jacob leaving for Haran.",
+      "contextAnchor": "jacob-leaves",
+      "contextLabel": "The departure just afterward is worked out as"
+    },
+    "summary": "Isaac is old and cannot see. He asks Esau to hunt and bring food so he can bless him. Rebekah hears and sends Jacob in, wearing Esau's clothes and goatskins. Isaac blesses Jacob with grain and wine, and with rule over peoples. Esau returns, cries out, and receives a harder word: he will live by the sword and serve his brother, then break loose. Esau plans to kill Jacob. Rebekah sends Jacob to her brother Laban."
+  },
+  {
+    "id": "jacobs-ladder",
+    "title": "Jacob's dream at Bethel",
+    "era": "isaac",
+    "order": 240,
+    "refs": [
+      "Gen 28:10–22"
+    ],
+    "personIds": [
+      "jacob"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "jacob-leaves"
+    },
+    "summary": "Jacob leaves Beersheba for Haran. He sleeps with a stone for a pillow and dreams of a stairway from earth to heaven, with the angels of God going up and down, and the LORD above it. God promises him the land, offspring like the dust of the earth, and to keep him and bring him back. Jacob sets up the stone as a pillar, names the place Bethel, and vows that the LORD will be his God."
+  },
+  {
+    "id": "laban",
+    "title": "The years with Laban",
+    "era": "isaac",
+    "order": 250,
+    "refs": [
+      "Gen 29–31"
+    ],
+    "personIds": [
+      "jacob",
+      "laban",
+      "leah",
+      "rachel",
+      "bilhah",
+      "zilpah",
+      "reuben",
+      "simeon",
+      "levi",
+      "judah",
+      "dan",
+      "naphtali",
+      "gad",
+      "asher",
+      "issachar",
+      "zebulun",
+      "dinah",
+      "joseph"
+    ],
+    "when": {
+      "type": "range",
+      "start": "jacob-leaves",
+      "end": "jacob-returns",
+      "note": "Jacob says the twenty years were fourteen for Laban's two daughters and six for the flocks."
+    },
+    "summary": "Jacob meets Rachel at a well and agrees to serve seven years for her. On the wedding night Laban gives him Leah, then Rachel a week later for seven more years. Leah bears Reuben, Simeon, Levi, and Judah. Bilhah bears Dan and Naphtali. Zilpah bears Gad and Asher. Leah then bears Issachar, Zebulun, and Dinah. Rachel bears Joseph, and Jacob asks to leave. He stays and gains flocks. He says he has served fourteen years for the daughters and six for the flocks. God tells him to return. He leaves while Laban is away shearing sheep. Laban catches up, and they make a covenant and part."
+  },
+  {
+    "id": "wrestling",
+    "title": "Jacob is named Israel",
+    "era": "isaac",
+    "order": 260,
+    "refs": [
+      "Gen 32–33"
+    ],
+    "personIds": [
+      "jacob",
+      "esau"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "jacob-returns"
+    },
+    "summary": "Jacob fears meeting Esau. He sends gifts ahead and prays. That night at the Jabbok he is left alone, and a man wrestles with him until daybreak and puts his hip out of joint. Jacob's name is changed to Israel, because he has striven with God and with men and has prevailed. He calls the place Peniel. In the morning Esau runs to meet him, embraces him, and they part in peace."
+  },
+  {
+    "id": "dinah",
+    "title": "Dinah, and Rachel's death",
+    "era": "isaac",
+    "order": 270,
+    "refs": [
+      "Gen 34–35"
+    ],
+    "personIds": [
+      "dinah",
+      "jacob",
+      "simeon",
+      "levi",
+      "shechem",
+      "hamor",
+      "rachel",
+      "benjamin",
+      "deborah"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "Genesis places this after Jacob returns to Canaan and before the Joseph story. It gives no year."
+    },
+    "summary": "Dinah goes out to see the women of the land. Shechem, son of Hamor the Hivite, seizes her and lays with her by force, then asks to marry her. Jacob's sons tell the men of the city to be circumcised. While they are recovering, Simeon and Levi kill them and bring Dinah out. Jacob fears the people around them. After this the family goes to Bethel. Rebekah's nurse Deborah dies and is buried there. On the road, Rachel dies giving birth to Benjamin and is buried near Ephrath, that is Bethlehem. She names the child Ben-oni. Jacob names him Benjamin."
+  },
+  {
+    "id": "joseph-sold",
+    "title": "Joseph is sold",
+    "era": "joseph",
+    "order": 280,
+    "refs": [
+      "Gen 37"
+    ],
+    "personIds": [
+      "joseph",
+      "jacob",
+      "reuben",
+      "simeon",
+      "levi",
+      "judah",
+      "dan",
+      "naphtali",
+      "gad",
+      "asher",
+      "issachar",
+      "zebulun"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "joseph-sold"
+    },
+    "summary": "Joseph is 17. He brings Jacob a bad report of his brothers, and Jacob gives him a special robe. He dreams that his brothers' sheaves bow to his, and that the sun, moon, and eleven stars bow to him. His brothers hate him. At Dothan they throw him into a pit. Judah says to sell him rather than kill him. Traders take him to Egypt, and he is sold to Potiphar, an officer of Pharaoh. The chapter calls the traders both Midianites and Ishmaelites. The brothers dip the robe in goat's blood. Jacob mourns and will not be comforted."
+  },
+  {
+    "id": "judah-tamar",
+    "title": "Judah and Tamar",
+    "era": "joseph",
+    "order": 290,
+    "refs": [
+      "Gen 38"
+    ],
+    "personIds": [
+      "judah",
+      "shuas-daughter",
+      "er",
+      "onan",
+      "shelah-judah",
+      "tamar",
+      "perez",
+      "zerah-judah"
+    ],
+    "when": {
+      "type": "unspecified",
+      "note": "Genesis places this account between Joseph's sale and his rise in Egypt. The marriages and the children take years. No single year is given."
+    },
+    "summary": "Judah marries the daughter of a Canaanite named Shua. Their sons are Er, Onan, and Shelah. Judah gives Tamar to Er. Er dies, wicked in the LORD's sight. Onan refuses to raise up a child for his brother, and he dies too. Judah sends Tamar home until Shelah grows up, but he does not give Shelah to her. Tamar disguises herself. Judah does not recognize her, sleeps with her, and leaves his seal, cord, and staff. When she is pregnant he calls for her to be burned, then recognizes his things and says she is more in the right than he is. She bears twins, Perez and Zerah."
+  },
+  {
+    "id": "joseph-prison",
+    "title": "Potiphar's house and the prison",
+    "era": "joseph",
+    "order": 300,
+    "refs": [
+      "Gen 39–40"
+    ],
+    "personIds": [
+      "joseph",
+      "potiphar"
+    ],
+    "when": {
+      "type": "range",
+      "start": "joseph-sold",
+      "end": "joseph-rise",
+      "note": "The cupbearer and the baker dream in the prison. Genesis 41:1 says two full years pass after that, and then Pharaoh dreams."
+    },
+    "summary": "The LORD is with Joseph, and Potiphar puts him over the house. Potiphar's wife asks Joseph to lie with her. He refuses. She keeps his garment and accuses him, and Potiphar puts him in prison. There too the LORD is with him, and the keeper puts the prisoners in his care. Pharaoh's cupbearer and baker dream. Joseph says the meanings belong to God. In three days the cupbearer is restored and the baker is hanged, as Joseph said. The cupbearer forgets him."
+  },
+  {
+    "id": "isaac-death",
+    "title": "Isaac dies",
+    "era": "isaac",
+    "order": 310,
+    "refs": [
+      "Gen 35:27–29"
+    ],
+    "personIds": [
+      "isaac",
+      "esau",
+      "jacob"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "isaac-death"
+    },
+    "summary": "Isaac dies at 180, old and full of days. Esau and Jacob bury him. By the ages in Genesis this falls after Joseph has been sold and before Joseph stands before Pharaoh. Genesis records the death earlier, at the end of the account of Jacob's return, before the Joseph story begins."
+  },
+  {
+    "id": "joseph-rises",
+    "title": "Joseph rules in Egypt",
+    "era": "joseph",
+    "order": 320,
+    "refs": [
+      "Gen 41"
+    ],
+    "personIds": [
+      "joseph",
+      "pharaoh",
+      "asenath",
+      "potiphera",
+      "manasseh",
+      "ephraim"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "joseph-rise"
+    },
+    "summary": "Pharaoh dreams of seven thin cows eating seven fat cows, and of seven thin ears swallowing seven full ears. No one can interpret the dreams. The cupbearer remembers Joseph. Joseph says God gives the meaning: seven years of plenty, then seven years of famine. He advises Pharaoh to store grain. Pharaoh sets Joseph over Egypt. Joseph is 30. He marries Asenath, daughter of Potiphera, priest of On. Before the famine she bears Manasseh and Ephraim."
+  },
+  {
+    "id": "brothers-egypt",
+    "title": "The brothers come to Egypt",
+    "era": "joseph",
+    "order": 330,
+    "refs": [
+      "Gen 42–45"
+    ],
+    "personIds": [
+      "jacob",
+      "reuben",
+      "simeon",
+      "levi",
+      "judah",
+      "dan",
+      "naphtali",
+      "gad",
+      "asher",
+      "issachar",
+      "zebulun",
+      "joseph",
+      "benjamin"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "family-egypt"
+    },
+    "summary": "The famine reaches Canaan. Jacob sends ten sons for grain and keeps Benjamin home. They bow to Joseph and do not know him. He speaks harshly, keeps Simeon, and sends them back for Benjamin. When the grain runs out, Judah promises to answer for the boy, and Jacob lets him go. Joseph's cup is found in Benjamin's sack. Judah offers himself in Benjamin's place. Joseph tells them who he is. He says God sent him ahead to preserve life. Two years of famine have passed, with five years left. Pharaoh invites the whole family to come."
+  },
+  {
+    "id": "family-egypt",
+    "title": "The family moves to Egypt",
+    "era": "joseph",
+    "order": 340,
+    "refs": [
+      "Gen 46–47"
+    ],
+    "personIds": [
+      "jacob",
+      "reuben",
+      "simeon",
+      "levi",
+      "judah",
+      "dan",
+      "naphtali",
+      "gad",
+      "asher",
+      "issachar",
+      "zebulun",
+      "joseph",
+      "benjamin"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "family-egypt"
+    },
+    "summary": "At Beersheba God tells Jacob not to fear going down to Egypt: God will make him a nation there and bring him up again. Jacob and his offspring travel. Genesis lists the names and says the house of Jacob that came into Egypt numbered seventy. Joseph meets his father in Goshen. Jacob says he can die now that he has seen his face. He tells Pharaoh that his years of sojourning are 130. Through the rest of the famine Joseph feeds the people. When their money and livestock are gone, he buys the land for Pharaoh, except the priests' land, and the people give a fifth to Pharaoh."
+  },
+  {
+    "id": "jacob-blessing-death",
+    "title": "Jacob blesses his sons and dies",
+    "era": "joseph",
+    "order": 350,
+    "refs": [
+      "Gen 48–50:21"
+    ],
+    "personIds": [
+      "jacob",
+      "manasseh",
+      "ephraim",
+      "reuben",
+      "simeon",
+      "levi",
+      "judah",
+      "dan",
+      "naphtali",
+      "gad",
+      "asher",
+      "issachar",
+      "zebulun",
+      "joseph",
+      "benjamin"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "jacob-death"
+    },
+    "summary": "Jacob lives seventeen years in Egypt. He blesses Ephraim ahead of the older Manasseh and takes Joseph's sons as his own. He calls his sons and speaks over each one. He asks to be buried in the cave of Machpelah with Abraham and Sarah, Isaac and Rebekah, and Leah. He dies at 147. Joseph and his brothers bury him there. The brothers fear Joseph will repay them. Joseph says they meant evil against him, but God meant it for good, to save many people. He will provide for them."
+  },
+  {
+    "id": "joseph-death",
+    "title": "Joseph dies",
+    "era": "joseph",
+    "order": 360,
+    "refs": [
+      "Gen 50:22–26"
+    ],
+    "personIds": [
+      "joseph",
+      "ephraim",
+      "manasseh",
+      "machir"
+    ],
+    "when": {
+      "type": "anchor",
+      "id": "joseph-death"
+    },
+    "summary": "Joseph lives 110 years. He sees Ephraim's children to the third generation, and the children of Machir, Manasseh's son, are brought up on his knees. He tells his brothers that God will surely visit them and bring them up out of Egypt to the land promised to Abraham, Isaac, and Jacob. He makes the sons of Israel swear to carry his bones when they go. He dies, and they embalm him and lay him in a coffin in Egypt."
+  }
+]
