@@ -1,8 +1,8 @@
 # From the Beginning
 
-An interactive timeline of Genesis for everyday readers. Follow the story from Creation to Joseph’s death, and follow the family back to Adam.
+A Bible timeline for everyday readers. This version is Genesis: one scrolling line from Creation to Joseph’s death. Later books can be added in sequence.
 
-The years are **Anno Mundi**: they are added up from the ages Genesis itself records (the Masoretic numbers behind most English Bibles). Where the book gives no age, the app says so instead of inventing one.
+The line is labeled in approximate BC and AD years. Genesis ages are still counted as Anno Mundi from the text. Where the book gives no age, the card says so.
 
 ## Run it locally
 
@@ -30,15 +30,17 @@ Until that is set, the workflow has nowhere to publish. After it is set, the sit
 
 ## How to use the timeline
 
-- **Timeline** is the story, in the order of the years. A bar chart across the top shows lives that overlap.
-- **Family** is the tree. The main line runs from Adam to Joseph. Cain’s line, the nations, Edom, and the other branches open when you ask.
-- **Lifespans** draws every life Genesis dates, on one scale.
-- Click a story to highlight the people in it. Click a person to highlight their stories.
-- **Trace line to Adam** lights the path of fathers back to Adam.
-- Search covers names (including older English spellings) and the stories.
-- The era filters are Primeval History (Genesis 1–11), Abraham (12–25), Isaac & Jacob (25–36), and Joseph (37–50).
+The home screen is a single vertical timeline. A sticky bar jumps to an era. Tap an event to open its summary, references, and the people in it. Search filters the line.
 
-A smaller BC date, when one is shown, is one traditional conversion of these same ages (Ussher: Creation in 4004 BC). It is labeled as one reading among others. Undated events do not get a BC year.
+**Family** and **Lifespans** are the Genesis views from the first version. They open from the links under the title. A name in a Genesis story opens that person’s card, including **Trace line to Adam**.
+
+Dates on the line are approximate BC years plus the Anno Mundi count from Genesis. From Abraham on, the BC labels follow a conservative chronology that puts his birth near 2166 BC. Before Abraham they are marked traditional and uncertain. **About the years** explains the choice.
+
+## What is still to come
+
+This version is Genesis only. Later passes can append the rest of the Bible in small steps: Exodus, then the rest of the Old Testament, then the New Testament. Also still ahead: a highlighted line from Adam to Jesus, where each book sits, a place map, and a scroll progress marker.
+
+The family tree, lifespans, and person cards are already available from the timeline. They are the Genesis views, not a second timeline.
 
 ## Data files
 
@@ -46,11 +48,15 @@ Stories and people are not hard-coded in the interface.
 
 | File | What it holds |
 | --- | --- |
+| `data/timeline/eras.json` | The sections of the line, in order. Genesis has four. A later book adds its own sections here. |
+| `data/timeline/scale.json` | How Anno Mundi years are labeled in BC. Abraham’s birth is about 2166 BC. |
 | `data/genesis/people.json` | Names, parents, spouses, and short summaries |
-| `data/genesis/events.json` | The stories, who is in them, and how each date is chosen |
-| `data/genesis/chronology.json` | The ages the book states, and nothing else |
+| `data/genesis/events.json` | The Genesis stories, fitted onto the front of the timeline |
+| `data/genesis/chronology.json` | The ages Genesis states, and nothing else |
 
-`src/chronology/derive.ts` is the only place those ages are added. Events point at anchors such as `"flood"` or `"joseph-sold"` instead of storing a hand-typed year.
+`src/chronology/derive.ts` is the only place the Genesis ages are added. Events point at anchors such as `"flood"` or `"joseph-sold"` instead of storing a hand-typed year. The timeline then labels them in BC using `data/timeline/scale.json`.
+
+A later book should get its own folder, for example `data/exodus/events.json`, and a section added to `data/timeline/eras.json`. The screen already walks the era list in order.
 
 ### Person
 

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "primeval",
+    "label": "Primeval history",
+    "short": "Primeval",
+    "years": "Genesis 1–11",
+    "summary": "Creation, the first families, the flood, and Babel. Years before Abraham are traditional and uncertain."
+  },
+  {
+    "id": "abraham",
+    "label": "Abraham",
+    "short": "Abraham",
+    "years": "Genesis 12–25",
+    "summary": "The call, the covenant, and the son Sarah waited for."
+  },
+  {
+    "id": "isaac",
+    "label": "Isaac and Jacob",
+    "short": "Isaac & Jacob",
+    "years": "Genesis 25–36",
+    "summary": "The twins, the blessing, and the years that turn Jacob into Israel."
+  },
+  {
+    "id": "joseph",
+    "label": "Joseph",
+    "short": "Joseph",
+    "years": "Genesis 37–50",
+    "summary": "From the pit at Dothan to providing for the family in Egypt."
+  }
+]

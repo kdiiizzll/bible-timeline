@@ -1,12 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
-import { ERAS } from "./eras";
 import { cx, prefersReducedMotion } from "./format";
 import { getModel, type Model } from "./model";
 import type { EraId, Person, ResolvedEvent } from "./types";
 import { Detail } from "./components/Detail";
 import { Lifespans } from "./components/Lifespans";
 import { Lineage } from "./components/Lineage";
-import { Timeline } from "./components/Timeline";
+import { Storyline } from "./components/Storyline";
 import { UiProvider, type Focus, type Tab, useUi } from "./ui";
 
 function focusFromHash(model: Model): Focus | null {
@@ -245,166 +244,31 @@ export function App() {
 
 function Shell() {
   const ui = useUi();
-  const showAside = ui.desktop && ui.tab !== "family";
   return (
     <div className={cx("app", `tab-${ui.tab}`)}>
-      <a className="skip" href="#main">
-        Skip to the stories
-      </a>
-      <Header />
-      {showAside && (
-        <aside className="tree-pane" aria-label="Family">
-          <Lineage />
-        </aside>
+      {ui.tab !== "timeline" && (
+        <header className="back-bar">
+          <button type="button" onClick={() => ui.setTab("timeline")}>
+            Back to the timeline
+          </button>
+          <h1>{ui.tab === "family" ? "Family" : "Lifespans"}</h1>
+          <button type="button" onClick={() => ui.setAboutOpen(true)}>
+            About the years
+          </button>
+        </header>
       )}
       <main id="main" className="main-pane">
-        {ui.tab === "timeline" && <Timeline />}
+        {ui.tab === "timeline" && <Storyline />}
         {ui.tab === "family" && <Lineage wide={ui.desktop} />}
         {ui.tab === "lifespans" && <Lifespans variant="full" />}
       </main>
-      {ui.sheetOpen && !ui.desktop && (
+      {ui.sheetOpen && (
         <button className="scrim" aria-label="Close details" onClick={() => ui.setSheetOpen(false)} />
       )}
       <aside className={cx("detail-pane", ui.sheetOpen && "open")} aria-label="Details">
         <Detail />
       </aside>
       <AboutDialog />
-    </div>
-  );
-}
-
-function Header() {
-  const ui = useUi();
-  const counts = Object.fromEntries(ERAS.map((era) => [era.id, ui.model.events.filter((event) => event.era === era.id).length]));
-  return (
-    <header className="topbar">
-      <div className="brand">
-        <p className="eyebrow">Genesis</p>
-        <h1>From the beginning</h1>
-        <p className="lede">
-          The story from Creation to Joseph, and the family you can follow back to Adam. The years are the ones you can count from the ages in the book.
-        </p>
-      </div>
-      <div className="tools">
-        <SearchBox />
-        <div className="eras" role="toolbar" aria-label="Filter the story by era">
-          <button type="button" aria-pressed={ui.era === "all"} onClick={() => ui.setEra("all")}>
-            All <span>{ui.model.events.length}</span>
-          </button>
-          {ERAS.map((era) => (
-            <button key={era.id} type="button" aria-pressed={ui.era === era.id} onClick={() => ui.setEra(era.id)}>
-              {era.label} <span>{counts[era.id]}</span>
-            </button>
-          ))}
-        </div>
-        <div className="tabs" role="tablist" aria-label="Ways to explore">
-          {(
-            [
-              ["timeline", "Timeline"],
-              ["family", "Family"],
-              ["lifespans", "Lifespans"],
-            ] as const
-          ).map(([id, label]) => (
-            <button
-              key={id}
-              type="button"
-              role="tab"
-              aria-selected={ui.tab === id}
-              onClick={() => ui.setTab(id)}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
-        <button type="button" className="text-button" onClick={() => ui.setAboutOpen(true)}>
-          About the years
-        </button>
-      </div>
-    </header>
-  );
-}
-
-function SearchBox() {
-  const ui = useUi();
-  const [open, setOpen] = useState(false);
-  const q = ui.normalizedQuery;
-  const people =
-    q.length < 2
-      ? []
-      : ui.model.people
-          .map((person) => ({ person, score: personScore(person, q) }))
-          .filter((item) => item.score < 99)
-          .sort((a, b) => a.score - b.score || a.person.name.localeCompare(b.person.name))
-          .slice(0, 6)
-          .map((item) => item.person);
-  const events =
-    q.length < 2
-      ? []
-      : ui.model.events
-          .map((event) => ({ event, score: eventScore(event, ui.model, q) }))
-          .filter((item) => item.score < 99)
-          .sort((a, b) => a.score - b.score || a.event.order - b.event.order)
-          .slice(0, 4)
-          .map((item) => item.event);
-  const show = open && q.length >= 2;
-
-  const choosePerson = (id: string) => {
-    ui.select({ kind: "person", id });
-    setOpen(false);
-  };
-  const chooseEvent = (id: string) => {
-    ui.select({ kind: "event", id });
-    ui.setTab("timeline");
-    setOpen(false);
-  };
-
-  return (
-    <div className="search">
-      <label htmlFor="finder">Search people and stories</label>
-      <input
-        id="finder"
-        value={ui.query}
-        placeholder="Try Abraham, flood, Dinah…"
-        autoComplete="off"
-        onChange={(event) => {
-          ui.setQuery(event.target.value);
-          setOpen(true);
-        }}
-        onFocus={() => setOpen(true)}
-        onBlur={() => window.setTimeout(() => setOpen(false), 160)}
-        onKeyDown={(event) => {
-          if (event.key === "Enter") {
-            if (people[0]) choosePerson(people[0].id);
-            else if (events[0]) chooseEvent(events[0].id);
-          }
-          if (event.key === "Escape") {
-            ui.setQuery("");
-            setOpen(false);
-          }
-        }}
-      />
-      {ui.query && (
-        <button type="button" className="clear-search" onClick={() => ui.setQuery("")} aria-label="Clear search">
-          Clear
-        </button>
-      )}
-      {show && (
-        <div className="search-results" role="listbox">
-          {people.length === 0 && events.length === 0 && <p>Nothing in Genesis matches that.</p>}
-          {people.map((person) => (
-            <button key={person.id} type="button" onMouseDown={(event) => event.preventDefault()} onClick={() => choosePerson(person.id)}>
-              <strong>{person.name}</strong>
-              <span>{person.disambiguator ?? "Person"}</span>
-            </button>
-          ))}
-          {events.map((event) => (
-            <button key={event.id} type="button" onMouseDown={(event) => event.preventDefault()} onClick={() => chooseEvent(event.id)}>
-              <strong>{event.title}</strong>
-              <span>Story</span>
-            </button>
-          ))}
-        </div>
-      )}
     </div>
   );
 }
